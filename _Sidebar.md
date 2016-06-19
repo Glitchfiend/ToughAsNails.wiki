@@ -8,10 +8,12 @@
 
 **[Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)**
 
-**[Blocks](https://github.com/Glitchfiend/ToughAsNails/wiki/Blocks)**
+**Blocks**
  - [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)
  - [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)
  - [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 
-**[Items](https://github.com/Glitchfiend/ToughAsNails/wiki/Items)**
-
+**Items**
+ - [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)
+ - [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock)
+ - [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteens)
