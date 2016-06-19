@@ -4,6 +4,6 @@ Seasons are a major feature in Tough As Nails.  Not only do grass and foliage co
 
 There are technically 12 seasons in Tough As Nails, with each of the 4 seasons (Spring, Summer, Autumn, and Winter) having an Early, Mid, and Late sub-season.  Each sub-season lasts for 7 in-game days by default, so a full year lasts for 84 in-game days.
 
-Aside from affecting body temperature, crops can also die in the winter if they are not heated by a heating coil.
+Aside from affecting [body temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature), crops can also die in the winter if they are not heated by a heating coil.
 
 The [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock) can be crafted to check the progression of the seasons.  There is also a [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor), which can be switched between the 4 main seasons, and gives off a redstone signal if the season it's set to is currently present in the world.
