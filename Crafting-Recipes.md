@@ -49,3 +49,87 @@
 ### Filtered Water
 
 ![](http://i.imgur.com/HgGY1ia.png)
+
+### Water Bottle
+
+![](http://i.imgur.com/h048Rrm.png)
+
+### Potion of Heat Resistance
+
+![](http://i.imgur.com/cnVoNuo.png)
+
+### Potion of Cold Resistance
+
+![](http://i.imgur.com/3P3UV0m.png)
+
+### Apple Juice
+
+![](http://i.imgur.com/z6LKMsZ.png)
+
+### Beetroot Juice
+
+![](http://i.imgur.com/ruXYTpP.png)
+
+### Cactus Juice
+
+![](http://i.imgur.com/jnFP8fY.png)
+
+### Carrot Juice
+
+![](http://i.imgur.com/UtB1hSC.png)
+
+### Chorus Fruit Juice
+
+![](http://i.imgur.com/KrHE7MS.png)
+
+### Glistering Melon Juice
+
+![](http://i.imgur.com/RiQJPUb.png)
+
+### Golden Apple Juice
+
+![](http://i.imgur.com/oC66Djh.png)
+
+### Golden Carrot Juice
+
+![](http://i.imgur.com/5mZXbeS.png)
+
+### Melon Juice
+
+![](http://i.imgur.com/Hs6bhxC.png)
+
+### Pumpkin Juice
+
+![](http://i.imgur.com/qBhNvAB.png)
+
+### Wool Helmet
+
+![](http://i.imgur.com/pDSeZYP.png)
+
+### Wool Chestplate
+
+![](http://i.imgur.com/9Qx8Hex.png)
+
+### Wool Leggings
+
+![](http://i.imgur.com/0W3GFgM.png)
+
+### Wool Boots
+
+![](http://i.imgur.com/woy8WwV.png)
+
+### Jelled Slime Helmet
+
+![](http://i.imgur.com/4IZt9Hc.png)
+
+### Jelled Slime Chestplate
+
+![](http://i.imgur.com/SpF49Zj.png)
+
+### Jelled Slime Leggings
+
+![](http://i.imgur.com/hOfJ3UT.png)
+
+### Jelled Slime Boots
+
+![](http://i.imgur.com/98iwwm2.png)
