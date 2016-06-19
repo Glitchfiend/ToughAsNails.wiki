@@ -6,4 +6,4 @@ There are technically 12 seasons in Tough As Nails, with each of the 4 seasons h
 
 Aside from affecting body temperature, crops can also die in the winter if they are not heated by a heating coil.
 
-The Season Clock can be crafted to check the progression of the seasons.  There is also a [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor), which can be switched between the 4 main seasons, and gives off a redstone signal if the season it's set to is currently present in the world.
+The [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock) can be crafted to check the progression of the seasons.  There is also a [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor), which can be switched between the 4 main seasons, and gives off a redstone signal if the season it's set to is currently present in the world.
