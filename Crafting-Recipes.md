@@ -5,7 +5,7 @@
 * [Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#armor)
 
 # Blocks
-[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
+[Return to top](#top)
 
 ### Season Sensor
 
@@ -63,7 +63,7 @@
 ![](http://i.imgur.com/h048Rrm.png)
 
 # Juices
-[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
+[Return to top](#top)
 
 ### Apple Juice
 
