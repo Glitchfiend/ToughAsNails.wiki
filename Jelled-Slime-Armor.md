@@ -1,4 +1,4 @@
-Jelled Slime armor is another new type of armor in Tough As Nails.  It is crafted with Jelled Slime, and helps to cool the player off a lot, ideal for travelling in the Nether.  It gives 6 armor points when wearing a full set.
+Jelled Slime armor is another new type of armor in Tough As Nails.  It is crafted with [Jelled Slime](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime), and helps to cool the player off a lot, ideal for travelling in the Nether.  It gives 6 armor points when wearing a full set.
 
 ## Crafting Recipes
 
