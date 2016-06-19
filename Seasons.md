@@ -2,7 +2,7 @@
 
 Seasons are a major feature in Tough As Nails.  Not only do grass and foliage colors change between seasons, but temperatures shift, and in winter, snow can appear in some biomes that don't normally get snow.
 
-There are technically 12 seasons in Tough As Nails, with each of the 4 seasons having an Early, Mid, and Late sub-season.  Each sub-season lasts for 7 in-game days by default, so a full year lasts for 84 in-game days.
+There are technically 12 seasons in Tough As Nails, with each of the 4 seasons (Spring, Summer, Autumn, and Winter) having an Early, Mid, and Late sub-season.  Each sub-season lasts for 7 in-game days by default, so a full year lasts for 84 in-game days.
 
 Aside from affecting body temperature, crops can also die in the winter if they are not heated by a heating coil.
 
