@@ -1,4 +1,4 @@
-Freeze Powder is the opposite of Blaze Powder.  It is crafted from Freeze Rods, which are dropped by Freezes, and used in the crafting recipe for Ice Charges.
+Freeze Powder is the opposite of Blaze Powder.  It is crafted from [Freeze Rods](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Rod), which are dropped by [Freezes](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze), and used in the crafting recipe for [Ice Charges](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Charge).
 
 ## Crafting Recipe
 
