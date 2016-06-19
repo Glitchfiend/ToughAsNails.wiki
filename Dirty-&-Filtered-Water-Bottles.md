@@ -10,4 +10,6 @@ You can boil filtered water bottles in furnaces to get regular, clean water bott
 
 ## Recipes Used In
 
-### http://i.imgur.com/h048Rrm.png
+### Water Bottle
+
+![](http://i.imgur.com/h048Rrm.png)
