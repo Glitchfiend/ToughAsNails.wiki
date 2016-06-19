@@ -1,8 +1,8 @@
 * [Blocks](#blocks)
 * [Items](#items)
-* [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#juices)
-* [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#potions)
-* [Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#armor)
+* [Juices](#juices)
+* [Potions](#potions)
+* [Armor](#armor)
 
 # Blocks
 [Return to top](#top)
@@ -24,7 +24,7 @@
 ![](http://i.imgur.com/naz6dXP.png)
 
 # Items
-[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
+[Return to top](#top)
 
 ### Thermometer
 
@@ -106,7 +106,7 @@
 ![](http://i.imgur.com/qBhNvAB.png)
 
 # Potions
-[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
+[Return to top](#top)
 
 ### Potion of Heat Resistance
 
@@ -117,7 +117,7 @@
 ![](http://i.imgur.com/3P3UV0m.png)
 
 # Armor
-[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
+[Return to top](#top)
 
 ### Wool Helmet
 
