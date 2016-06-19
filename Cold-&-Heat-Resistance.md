@@ -1,1 +1,1 @@
-asdf
+Cold & Heat Resistance are status effects obtained from Potions of Cold/Heat Resistance.  While under the effects of it, you cannot obtain hypothermia/hyperthermia at all, and if you drink a potion of cold/heat resistance while under the effects of hypothermia/hyperthermia, it will clear the status effect.
