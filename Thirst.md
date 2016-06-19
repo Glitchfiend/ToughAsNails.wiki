@@ -1,5 +1,3 @@
-![](http://i.imgur.com/62lCMcw.gif)
-
 Thirst is one of the major components of Tough As Nails.  It's similar to hunger, and there are many ways to quench your thirst in-game.
 
 The Canteen is the most basic item for restoring thirst.  It can be crafted with just 6 pieces of leather, making it ideal for early-game survival.  However, water collected with the canteen will always be dirty, and have a very high chance of giving the Thirst effect.
