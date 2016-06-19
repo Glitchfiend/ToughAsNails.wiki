@@ -5,6 +5,7 @@
 * [Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#armor)
 
 # Blocks
+[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
 
 ### Season Sensor
 
