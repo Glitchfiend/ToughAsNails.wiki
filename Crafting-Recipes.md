@@ -24,6 +24,7 @@
 ![](http://i.imgur.com/naz6dXP.png)
 
 # Items
+[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
 
 ### Thermometer
 
@@ -62,6 +63,7 @@
 ![](http://i.imgur.com/h048Rrm.png)
 
 # Juices
+[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
 
 ### Apple Juice
 
@@ -104,6 +106,7 @@
 ![](http://i.imgur.com/qBhNvAB.png)
 
 # Potions
+[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
 
 ### Potion of Heat Resistance
 
@@ -114,6 +117,7 @@
 ![](http://i.imgur.com/3P3UV0m.png)
 
 # Armor
+[Return to top](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
 
 ### Wool Helmet
 
