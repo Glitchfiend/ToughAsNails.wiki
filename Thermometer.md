@@ -1,1 +1,5 @@
-asdf
+The thermometer is used to display the environment temperture.  You want to try and aim for the temperature needle to be as close to the middle as possible.
+
+### Crafting Recipe
+
+![](http://i.imgur.com/AeF7FF7.png)
