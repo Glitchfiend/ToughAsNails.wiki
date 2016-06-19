@@ -30,3 +30,8 @@
 **Armor**
  - [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)
  - [Jelled Slime Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime-Armor)
+
+**Effects**
+ - [Hypothermia/Hyperthermia](https://github.com/Glitchfiend/ToughAsNails/wiki/Hypothermia-&-Hyperthermia)
+ - [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)
+ - [Cold/Heat Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Cold-&-Heat-Resistance)
