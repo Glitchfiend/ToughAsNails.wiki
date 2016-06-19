@@ -2,4 +2,4 @@ The Thirst status effect isn't very dangerous, but it is something you want to t
 
 While under the effects of it, your [thirst level](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst) will drop faster than normal.  This is similar to the Hunger status effect that can be obtained from eating uncooked meats and other things.
 
-Clean water, as well as [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices), milk, and potions, do not have any chance of giving the Thirst status effect.
+Clean water, as well as [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices), milk, and [potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions), do not have any chance of giving the Thirst status effect.
