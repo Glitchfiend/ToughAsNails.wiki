@@ -1,15 +1,15 @@
-[Home](https://github.com/Glitchfiend/ToughAsNails/wiki)
+**[Home](https://github.com/Glitchfiend/ToughAsNails/wiki)**
 
-Features
+**Features**
  - [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons)
  - [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)
  - [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)
  - [Lowered Starting Health](https://github.com/Glitchfiend/ToughAsNails/wiki/Lowered-Starting-Health)
 
-[Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
+**[Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)**
 
-[Blocks](https://github.com/Glitchfiend/ToughAsNails/wiki/Blocks)
+**[Blocks](https://github.com/Glitchfiend/ToughAsNails/wiki/Blocks)**
  - [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)
 
-[Items](https://github.com/Glitchfiend/ToughAsNails/wiki/Items)
+**[Items](https://github.com/Glitchfiend/ToughAsNails/wiki/Items)**
 
