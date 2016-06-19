@@ -1,5 +1,5 @@
-* [Blocks](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#blocks)
-* [Items](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#items)
+* [Blocks](#blocks)
+* [Items](#items)
 * [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#juices)
 * [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#potions)
 * [Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#armor)
