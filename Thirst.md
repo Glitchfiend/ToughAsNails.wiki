@@ -10,19 +10,19 @@ You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/w
 
 In addition, potions and buckets of milk also restore thirst.  Here is a full list of items that can restore thirst, as well as how much they restore:
 
- - Canteen (x1 Use): 1
- - Dirty Water Bottle: 1
- - Filtered Water Bottle: 2
- - Water Bottle: 3
- - Potion: 3
- - Milk Bucket: 4
- - Apple Juice: 4
- - Beetroot Juice: 5
- - Cactus Juice: 4
- - Carrot Juice: 4
- - Chorus Fruit Juice: 3
- - Glistering Melon Juice: 8
- - Golden Apple Juice: 10
- - Golden Carrot Juice: 7
- - Melon Juice: 3.5
- - Pumpkin Juice: 3
+ - **Canteen (x1 Use):** 1
+ - **Dirty Water Bottle:** 1
+ - **Filtered Water Bottle:** 2
+ - **Water Bottle:** 3
+ - **Potion:** 3
+ - **Milk Bucket:** 4
+ - **Apple Juice:** 4
+ - **Beetroot Juice:** 5
+ - **Cactus Juice:** 4
+ - **Carrot Juice:** 4
+ - **Chorus Fruit Juice:** 3
+ - **Glistering Melon Juice:** 8
+ - **Golden Apple Juice:** 10
+ - **Golden Carrot Juice:** 7
+ - **Melon Juice:** 3.5
+ - **Pumpkin Juice:** 3
