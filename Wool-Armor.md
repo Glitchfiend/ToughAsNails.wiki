@@ -1,4 +1,4 @@
-Wool Armor is a new type of armor in Tough As Nails.  It doesn't give a lot of protection, but it does warm the player up a lot.  It is very easy to craft, only requiring wool.
+Wool Armor is a new type of armor in Tough As Nails.  It doesn't give a lot of protection, at only 3.5 armor points when wearing a full set, but it does warm the player up a lot.  It is very easy to craft, only requiring wool.
 
 ## Crafting Recipes
 
