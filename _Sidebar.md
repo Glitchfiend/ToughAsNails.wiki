@@ -18,3 +18,12 @@
  - [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock)
  - [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteens)
  - [Charcoal Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter)
+ - [Ice Cube](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cube)
+ - [Ice Charge](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Charge)
+ - [Freeze Rod](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Rod)
+ - [Freeze Powder](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Powder)
+ - [Jelled Slime](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime)
+ - Dirty & Filtered Water Bottles
+ - [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)
+ - [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
+ - [Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Armor)
