@@ -1,10 +1,14 @@
 # Index
 
-[Blocks](#blocks)  
-[Items](#items)  
-[Juices](#juices)  
-[Potions](#potions)  
-[Armor](#armor)  
+**[Blocks](#blocks)**
+
+**[Items](#items)**
+
+**[Juices](#juices)**
+
+**[Potions](#potions)**
+
+**[Armor](#armor)**
 
 ---
 
