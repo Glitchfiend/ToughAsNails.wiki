@@ -1,3 +1,9 @@
+* Blocks
+* Items
+* Juices
+* Potions
+* Armor
+
 # Blocks
 
 ### Season Sensor
@@ -54,16 +60,6 @@
 
 ![](http://i.imgur.com/h048Rrm.png)
 
-# Potions
-
-### Potion of Heat Resistance
-
-![](http://i.imgur.com/cnVoNuo.png)
-
-### Potion of Cold Resistance
-
-![](http://i.imgur.com/3P3UV0m.png)
-
 # Juices
 
 ### Apple Juice
@@ -105,6 +101,16 @@
 ### Pumpkin Juice
 
 ![](http://i.imgur.com/qBhNvAB.png)
+
+# Potions
+
+### Potion of Heat Resistance
+
+![](http://i.imgur.com/cnVoNuo.png)
+
+### Potion of Cold Resistance
+
+![](http://i.imgur.com/3P3UV0m.png)
 
 # Armor
 
