@@ -1,1 +1,23 @@
-asdf
+Jelled Slime is a material created with slime balls and ice cubes.  It can then be used to craft Jelled Slime armor, which helps to lower the player's body temperature.
+
+## Crafting Recipe
+
+![](http://i.imgur.com/0NcBx7o.png)
+
+## Recipes Used In
+
+### Jelled Slime Helmet
+
+![](http://i.imgur.com/4IZt9Hc.png)
+
+### Jelled Slime Chestplate
+
+![](http://i.imgur.com/SpF49Zj.png)
+
+### Jelled Slime Leggings
+
+![](http://i.imgur.com/hOfJ3UT.png)
+
+### Jelled Slime Boots
+
+![](http://i.imgur.com/98iwwm2.png)
