@@ -1,1 +1,5 @@
-asdf
+The charcoal filter is used to filter dirty water bottles.  After filtering a dirty water bottle, you can then boil the filtered water bottle to get a clean water bottle, usable for potions, juices, and more.
+
+### Crafting Recipe
+
+![](http://i.imgur.com/7BILnxz.png)
