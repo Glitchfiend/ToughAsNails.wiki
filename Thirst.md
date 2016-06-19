@@ -6,4 +6,4 @@ The Thirst effect will make your thirst drop at a faster rate, similar to the Hu
 
 To prevent this, you can collect water with glass bottles, and filter/clean it.  All water collected by water bottles will be [dirty at the start, and you must filter it](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles) with a [charcoal filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter) before you can clean it by boiling it in a furnace.
 
-You can also make various juices with clean water, sugar, and various fruits/vegetables.  They restore more thirst than water, so it's a great option if you plan on travelling or won't be near water for a while.
+You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices) with clean water, sugar, and various fruits/vegetables.  They restore more thirst than water, so it's a great option if you plan on travelling or won't be near water for a while.
