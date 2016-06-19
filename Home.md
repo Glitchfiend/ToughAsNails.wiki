@@ -12,5 +12,5 @@ Here you can find crafting recipes, information about core features of the mod, 
 ### Information:
 
 * [Blocks](https://github.com/Glitchfiend/ToughAsNails/wiki/Blocks)
-* Items
-* Crafting Recipes
+* [Items](https://github.com/Glitchfiend/ToughAsNails/wiki/Items)
+* [Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)
