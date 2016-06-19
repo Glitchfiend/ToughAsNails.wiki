@@ -1,8 +1,8 @@
-* Blocks
-* Items
-* Juices
-* Potions
-* Armor
+* [Blocks](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#blocks)
+* [Items](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#items)
+* [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#juices)
+* [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#potions)
+* [Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes#armor)
 
 # Blocks
 
