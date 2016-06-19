@@ -1,4 +1,4 @@
-Jelled Slime is a material created with slime balls and [ice cubes](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cube).  It can then be used to craft Jelled Slime armor, which helps to lower the player's body temperature.
+Jelled Slime is a material created with slime balls and [ice cubes](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cube).  It can then be used to craft [Jelled Slime armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime-Armor), which helps to lower the player's body temperature.
 
 ## Crafting Recipe
 
