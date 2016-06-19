@@ -8,3 +8,9 @@ Here you can find crafting recipes, information about core features of the mod, 
 * Thirst
 * Body Temperature
 * Lowered Starting Health
+
+### Information:
+
+* Blocks
+* Items
+* Crafting Recipes
