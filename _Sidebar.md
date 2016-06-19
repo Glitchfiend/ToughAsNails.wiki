@@ -26,4 +26,7 @@
  - Dirty & Filtered Water Bottles
  - [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)
  - [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
- - [Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Armor)
+
+**Armor**
+ - [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)
+ - [Jelled Slime Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime-Armor)
