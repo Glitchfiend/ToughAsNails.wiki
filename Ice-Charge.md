@@ -1,4 +1,4 @@
-Ice Charges are essentially the opposite of Fire Charges.  They can be used on water blocks by right clicking to turn them into ice blocks.  They are also used to craft Potions of Cold Resistance.
+Ice Charges are essentially the opposite of Fire Charges.  They can be used on water blocks by right clicking to turn them into ice blocks.  They are also used to craft [Potions of Cold Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions).
 
 ## Crafting Recipe
 
