@@ -1,0 +1,17 @@
+Body Temperature is arguably the most prominent feature in Tough As Nails.  Your body temperature is controlled by many different things, from the biome temperature, to the time of day, and more.
+
+Below is a full list of things that can affect your body temperature:
+
+- Biome Temperature
+- Heat/Cooling Source Blocks
+- Heating/Cooling Coils
+- Sprinting
+- Armor
+- Seasons
+- Time of Day
+- Weather
+- Wetness
+
+There are a variety of ways to control your body temperature so that you don't get hypothermia/hyperthermia.  For getting warm, the easiest way is to make a campfire.  It's good for early-game survival, and requires very little resources.  For cooling off, water is a great way to keep cool.
+
+Other ways to control your body temperature include armor, where wool armor and leather armor can warm you up, and diamond armor and jelled slime armor can cool you off, heating/cooling coils, which are ideal for houses, potions of cold/heat resistance, and various other blocks that will heat you up/cool you off.
