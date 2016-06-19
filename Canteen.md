@@ -1,1 +1,7 @@
-asdf
+The canteen is a basic thirst-restoring item.  You can use it on water blocks by right clicking, and it will fill the canteen up.
+
+Canteens can be be drank from 3 times before they need to be filled again.  Each use of the canteen restores 1 thirst point, and has a high chance of giving the Thirst status effect, which drains your thirst level faster.
+
+### Crafting Recipe
+
+![](http://i.imgur.com/Oxy7xCS.png)
