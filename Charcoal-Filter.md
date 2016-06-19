@@ -3,3 +3,9 @@ The charcoal filter is used to filter dirty water bottles.  After filtering a di
 ## Crafting Recipe
 
 ![](http://i.imgur.com/7BILnxz.png)
+
+## Recipes Used In
+
+### Filtered Water Bottle
+
+![](http://i.imgur.com/HgGY1ia.png)
