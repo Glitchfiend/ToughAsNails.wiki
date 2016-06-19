@@ -3,3 +3,8 @@
 Here you can find crafting recipes, information about core features of the mod, and more!
 
 ### Features:
+
+* Seasons
+* Thirst
+* Body Temperature
+* Lowered Starting Health
