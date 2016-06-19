@@ -4,9 +4,9 @@ Here you can find crafting recipes, information about core features of the mod, 
 
 ### Features:
 
-* Seasons
-* Thirst
-* Body Temperature
+* [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons)
+* [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)
+* [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)
 * Lowered Starting Health
 
 ### Information:
