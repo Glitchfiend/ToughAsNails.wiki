@@ -17,3 +17,4 @@
  - [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)
  - [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock)
  - [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteens)
+ - [Charcoal Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter)
