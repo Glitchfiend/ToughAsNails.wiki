@@ -10,6 +10,7 @@
 
 **[Blocks](https://github.com/Glitchfiend/ToughAsNails/wiki/Blocks)**
  - [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)
+ - [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)
 
 **[Items](https://github.com/Glitchfiend/ToughAsNails/wiki/Items)**
 
