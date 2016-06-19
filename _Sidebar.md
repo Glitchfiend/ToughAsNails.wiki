@@ -17,6 +17,7 @@
  - [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)
  - [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock)
  - [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)
+ - [Lifeblood Crystal](https://github.com/Glitchfiend/ToughAsNails/wiki/Lifeblood-Crystal)
  - [Charcoal Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter)
  - [Ice Cube](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cube)
  - [Ice Charge](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Charge)
