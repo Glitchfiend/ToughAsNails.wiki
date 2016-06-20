@@ -9,8 +9,8 @@
  - [Lowered Starting Health](https://github.com/Glitchfiend/ToughAsNails/wiki/Lowered-Starting-Health)
 
 **Blocks**
- - [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)
- ![](http://i.imgur.com/ssFvDS2.png) [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)
+ - [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)  
+ ![](http://i.imgur.com/ssFvDS2.png) [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)  
  ![](http://i.imgur.com/tLGNned.png) [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 
 **Items**
