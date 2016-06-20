@@ -1,3 +1,5 @@
+![](http://i.imgur.com/HwwF7K0.png)
+
 Juices are the best drinks available in Tough As Nails.  They restore more thirst than most other drinks, but require clean water to craft, as well as sugar, and whatever fruit/vegetable you're using.
 
 Below is a list of how much thirst each type of juice restores:
