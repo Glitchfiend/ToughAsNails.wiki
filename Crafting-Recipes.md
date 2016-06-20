@@ -48,7 +48,7 @@
 
 ### Charcoal Filter
 
-![](http://i.imgur.com/7BILnxz.png)
+![](http://i.imgur.com/oI282tE.png)
 
 ### Jelled Slime
 
