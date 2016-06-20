@@ -8,12 +8,12 @@
  - [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)
  - [Lowered Starting Health](https://github.com/Glitchfiend/ToughAsNails/wiki/Lowered-Starting-Health)
 
-**Blocks**
+**Blocks**  
  [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)  
 ![](http://i.imgur.com/ssFvDS2.png) [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)  
 ![](http://i.imgur.com/tLGNned.png) [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 
-**Items**
+**Items**  
 ![](http://i.imgur.com/Ge0doVV.png) [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)  
 ![](http://i.imgur.com/aybSO4r.png) [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock)  
 ![](http://i.imgur.com/uRWPxk3.png) [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
@@ -28,11 +28,11 @@
 ![](http://i.imgur.com/UXc3Epl.png) [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)  
  [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
 
-**Armor**
+**Armor**  
 ![](http://i.imgur.com/9pMSb1W.png) [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)  
 ![](http://i.imgur.com/C94fvRr.png) [Jelled Slime Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime-Armor)
 
-**Status Effects**
+**Status Effects**  
 ![](http://i.imgur.com/OhFJa9X.png) [Hypothermia/Hyperthermia](https://github.com/Glitchfiend/ToughAsNails/wiki/Hypothermia-&-Hyperthermia)
 ![](http://i.imgur.com/ejVqcW6.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)
 ![](http://i.imgur.com/NZHbSbR.png) [Cold/Heat Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Cold-&-Heat-Resistance)
