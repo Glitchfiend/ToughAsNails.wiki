@@ -2,6 +2,8 @@
 
 The charcoal filter is used to [filter dirty water bottles](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles).  After filtering a dirty water bottle, you can then boil the filtered water bottle to get a clean water bottle, usable for [potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions), [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices), and more.
 
+Note: Charcoal filters can only be crafted with actual charcoal.  Coal cannot be used as a substitute.
+
 ## Crafting Recipe
 
 ![](http://i.imgur.com/oI282tE.png)
