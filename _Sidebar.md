@@ -29,7 +29,7 @@
 ![](http://i.imgur.com/7d9NL5q.png) [Jelled Slime](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime)  
 ![](http://i.imgur.com/jwmiI0x.png) [Dirty & Filtered Water Bottles](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles)  
 ![](http://i.imgur.com/UXc3Epl.png) [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)  
- [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
+![](http://i.imgur.com/zUqW5eI.png) [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
 
 **Armor**
 
