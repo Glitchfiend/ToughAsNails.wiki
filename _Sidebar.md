@@ -11,7 +11,7 @@
 **Blocks**  
 ![](http://i.imgur.com/dsjwUMZ.png) [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)  
 ![](http://i.imgur.com/ssFvDS2.png) [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)  
-![](http://i.imgur.com/tLGNned.png) [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
+![](http://i.imgur.com/K5bVCfx.png) [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 
 **Items**  
 ![](http://i.imgur.com/Ge0doVV.png) [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)  
@@ -24,7 +24,7 @@
 ![](http://i.imgur.com/2RUA3vk.png) [Freeze Rod](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Rod)  
 ![](http://i.imgur.com/Tb7WK8E.png) [Freeze Powder](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Powder)  
 ![](http://i.imgur.com/7d9NL5q.png) [Jelled Slime](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime)  
-![](http://i.imgur.com/Sh8eTAu.png) [Dirty & Filtered Water Bottles](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles)  
+![](http://i.imgur.com/jwmiI0x.png) [Dirty & Filtered Water Bottles](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles)  
 ![](http://i.imgur.com/UXc3Epl.png) [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)  
  [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
 
