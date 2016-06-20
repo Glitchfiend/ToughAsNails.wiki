@@ -1,4 +1,4 @@
-![](http://i.imgur.com/8WjozEe.gif)
+![](https://upload.wikimedia.org/wikipedia/en/7/7b/NSApolygraphvideo.webm)
 
 Seasons are a major feature in Tough As Nails.  Not only do grass and foliage colors change between seasons, but temperatures shift, and in winter, snow can appear in some biomes that don't normally get snow.
 
