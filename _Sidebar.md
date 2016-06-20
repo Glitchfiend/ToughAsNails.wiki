@@ -2,6 +2,8 @@
 
 **[Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)**
 
+**[Commands](https://github.com/Glitchfiend/ToughAsNails/wiki/Commands)**
+
 **Features**
 
 ![](http://i.imgur.com/GC3NG5X.png) [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons)  
