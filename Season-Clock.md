@@ -1,3 +1,5 @@
+![](http://i.imgur.com/Z834Qhe.png)
+
 The Season Clock is used to display the current point in the [seasonal cycle](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons).  It functions like the regular clock item.  The Season Clock is also used in the crafting recipe for the [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor).
 
 ## Crafting Recipe
