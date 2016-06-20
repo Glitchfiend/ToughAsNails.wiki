@@ -1,5 +1,3 @@
-![](http://i.imgur.com/8vk5GXf.gif)
-
 Body Temperature is arguably the most prominent feature in Tough As Nails.  Your body temperature is controlled by many different things, from the biome temperature, to the time of day, and more.
 
 Below is a full list of things that can affect your body temperature:
