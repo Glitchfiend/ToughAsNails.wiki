@@ -1,5 +1,3 @@
-![](http://i.imgur.com/Pz09Tvd.gif)
-
 Lowered Starting Health is one of the primary features of Tough As Nails.  Depending on the difficulty level, you will start with less health than normal.
 
 **Peaceful:** 10
