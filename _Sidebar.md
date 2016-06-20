@@ -10,8 +10,8 @@
 
 **Blocks**
  - [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)
- - [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)
- - [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
+ ![](http://i.imgur.com/ssFvDS2.png) [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)
+ ![](http://i.imgur.com/tLGNned.png) [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 
 **Items**
  - [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)
