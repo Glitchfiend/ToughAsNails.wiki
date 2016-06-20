@@ -1,4 +1,4 @@
-![](http://i.imgur.com/T5yIDZ6.png)
+![](http://i.imgur.com/SjGgw3v.png)
 
 Freezes are hostile mobs, similar in design to Blazes, that spawn in the Ice Plains and Ice Mountain biomes at night.  They shoot iceballs at the player, which deal damage.
 
