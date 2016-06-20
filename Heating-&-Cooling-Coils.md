@@ -1,3 +1,5 @@
+![](http://i.imgur.com/NVFmc4C.png)  ![](http://i.imgur.com/LiKJ9Rf.png)
+
 Heating and Cooling Coils are devices that can heat/cool large, roofed areas.  They are powered with redstone, and crafted with Blaze/Freeze rods, making them more of a mid-game feature.
 
 Whenever they are active, they will heat/cool a wide radius, and will check for blocks that "can't see the sky," so that the heating/cooling doesn't spread outside.  They are ideal for long-term heating/cooling in houses, greenhouses, and so on.
