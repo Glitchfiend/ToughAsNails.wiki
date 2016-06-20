@@ -33,6 +33,6 @@
 ![](http://i.imgur.com/C94fvRr.png) [Jelled Slime Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime-Armor)
 
 **Status Effects**  
-![](http://i.imgur.com/OhFJa9X.png) [Hypothermia/Hyperthermia](https://github.com/Glitchfiend/ToughAsNails/wiki/Hypothermia-&-Hyperthermia)
-![](http://i.imgur.com/ejVqcW6.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)
+![](http://i.imgur.com/OhFJa9X.png) [Hypothermia/Hyperthermia](https://github.com/Glitchfiend/ToughAsNails/wiki/Hypothermia-&-Hyperthermia)  
+![](http://i.imgur.com/ejVqcW6.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)  
 ![](http://i.imgur.com/NZHbSbR.png) [Cold/Heat Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Cold-&-Heat-Resistance)
