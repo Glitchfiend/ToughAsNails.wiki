@@ -1,8 +1,8 @@
 ![](http://i.imgur.com/v5mitmL.png)  ![](http://i.imgur.com/04Iyv0x.png)
 
-When using a glass bottle on water blocks in Tough As Nails, you receive a dirty water bottle instead of a clean water bottle.  Dirty water bottles can be drank to restore 1 thirst point, and have a high chance of giving the [Thirst status effect](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect).
+When using a glass bottle on water blocks in Tough As Nails, you receive a dirty water bottle instead of a clean water bottle.  Dirty water bottles can be drank to restore 1.5 thirst points, and have a high chance of giving the [Thirst status effect](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect).
 
-You can also filter dirty water bottles with [charcoal filters](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter), to get filtered water bottles.  Filtered water bottles can be drank to restore 2 thirst points, with a medium chance of giving the Thirst status effect.
+You can also filter dirty water bottles with [charcoal filters](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter), to get filtered water bottles.  Filtered water bottles can be drank to restore 2.5 thirst points, with a medium chance of giving the Thirst status effect.
 
 You can boil filtered water bottles in furnaces to get regular, clean water bottles, which can go on to be used for [potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions), [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices), and other things they're normally used for.
 
