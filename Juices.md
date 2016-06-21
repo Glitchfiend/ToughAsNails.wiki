@@ -6,14 +6,14 @@ Below is a list of how much thirst each type of juice restores:
 
  - **Apple Juice:** 4
  - **Beetroot Juice:** 5
- - **Cactus Juice:** 4
+ - **Cactus Juice:** 4.5
  - **Carrot Juice:** 4
- - **Chorus Fruit Juice:** 3
+ - **Chorus Fruit Juice:** 6
  - **Glistering Melon Juice:** 8
  - **Golden Apple Juice:** 10
  - **Golden Carrot Juice:** 7
- - **Melon Juice:** 3.5
- - **Pumpkin Juice:** 3
+ - **Melon Juice:** 4
+ - **Pumpkin Juice:** 3.5
 
 ## Crafting Recipes
 
