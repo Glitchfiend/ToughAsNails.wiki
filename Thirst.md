@@ -15,9 +15,9 @@ In addition, potions and buckets of milk also restore thirst.  Here is a full li
  - **Filtered Water Bottle:** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
  - **Water Bottle:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
  - **Potion:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
- - **Milk Bucket:** 5
+ - **Milk Bucket:** ![](http://i.imgur.com/BZO8zS7.png) (5)
  - **Apple Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
- - **Beetroot Juice:** 5
+ - **Beetroot Juice:** ![](http://i.imgur.com/BZO8zS7.png) (5)
  - **Cactus Juice:** ![](http://i.imgur.com/rK8gCuy.png) (4.5)
  - **Carrot Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
  - **Chorus Fruit Juice:** 6
