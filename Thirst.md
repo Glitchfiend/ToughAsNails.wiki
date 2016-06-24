@@ -13,8 +13,8 @@ In addition, potions and buckets of milk also restore thirst.  Here is a full li
  - **Dirty Water Canteen (x1 Use):** ![](http://i.imgur.com/DlhGIuT.png) (1.5)
  - **Dirty Water Bottle:** ![](http://i.imgur.com/DlhGIuT.png) (1.5)
  - **Filtered Water Bottle:** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
- - **Water Bottle:** 3.5
- - **Potion:** 3.5
+ - **Water Bottle:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
+ - **Potion:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
  - **Milk Bucket:** 5
  - **Apple Juice:** 4
  - **Beetroot Juice:** 5
@@ -25,4 +25,4 @@ In addition, potions and buckets of milk also restore thirst.  Here is a full li
  - **Golden Apple Juice:** 10
  - **Golden Carrot Juice:** 7
  - **Melon Juice:** 4
- - **Pumpkin Juice:** 3.5
+ - **Pumpkin Juice:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
