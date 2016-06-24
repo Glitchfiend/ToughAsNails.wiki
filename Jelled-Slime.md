@@ -4,7 +4,7 @@ Jelled Slime is a material created with slime balls and [ice cubes](https://gith
 
 ## Crafting Recipe
 
-![](http://i.imgur.com/0NcBx7o.png)
+![](http://i.imgur.com/oUKY0Cs.png)
 
 ## Recipes Used In
 
