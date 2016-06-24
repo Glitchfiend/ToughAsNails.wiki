@@ -4,16 +4,16 @@ Juices are the best drinks available in Tough As Nails.  They restore more thirs
 
 Below is a list of how much thirst each type of juice restores:
 
- - **Apple Juice:** 4
- - **Beetroot Juice:** 5
- - **Cactus Juice:** 4.5
- - **Carrot Juice:** 4
- - **Chorus Fruit Juice:** 6
- - **Glistering Melon Juice:** 8
- - **Golden Apple Juice:** 10
- - **Golden Carrot Juice:** 7
- - **Melon Juice:** 4
- - **Pumpkin Juice:** 3.5
+ - **Pumpkin Juice:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
+ - **Apple Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
+ - **Carrot Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
+ - **Melon Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
+ - **Cactus Juice:** ![](http://i.imgur.com/rK8gCuy.png) (4.5)
+ - **Beetroot Juice:** ![](http://i.imgur.com/BZO8zS7.png) (5)
+ - **Chorus Fruit Juice:** ![](http://i.imgur.com/a3DMEoJ.png) (6)
+ - **Golden Carrot Juice:** ![](http://i.imgur.com/EyXkwAr.png) (7)
+ - **Glistering Melon Juice:** ![](http://i.imgur.com/lVoBkYp.png) (8)
+ - **Golden Apple Juice:** ![](http://i.imgur.com/abhc55X.png) (10)
 
 ## Crafting Recipes
 
