@@ -1,9 +1,5 @@
 ![](http://i.imgur.com/HwwF7K0.png)
 
-Juices are the best drinks available in Tough As Nails.  They restore more thirst than most other drinks, but require clean water to craft, as well as sugar, and whatever fruit/vegetable you're using.
-
-Below is a list of how much thirst each type of juice restores:
-
  - **Pumpkin Juice:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
  - **Apple Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
  - **Carrot Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
@@ -14,6 +10,8 @@ Below is a list of how much thirst each type of juice restores:
  - **Golden Carrot Juice:** ![](http://i.imgur.com/EyXkwAr.png) (7)
  - **Glistering Melon Juice:** ![](http://i.imgur.com/lVoBkYp.png) (8)
  - **Golden Apple Juice:** ![](http://i.imgur.com/abhc55X.png) (10)
+
+Juices are the best drinks available in Tough As Nails.  They restore more thirst than most other drinks, but require clean water to craft, as well as sugar, and whatever fruit/vegetable you're using.
 
 ## Crafting Recipes
 
