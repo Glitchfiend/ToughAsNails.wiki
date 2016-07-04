@@ -1,7 +1,7 @@
 **[Home](https://github.com/Glitchfiend/ToughAsNails/wiki)**  
 **[Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)**  
 **[Commands](https://github.com/Glitchfiend/ToughAsNails/wiki/Commands)**  
-**Features: ** ![](http://i.imgur.com/5lWSNnd.png) [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons) - ![](http://i.imgur.com/xudiwx0.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst) - ![](http://i.imgur.com/qdbuDlV.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature) - ![](http://i.imgur.com/Pg8PO6i.png) [Lowered Starting Health](https://github.com/Glitchfiend/ToughAsNails/wiki/Lowered-Starting-Health)
+**Features:** ![](http://i.imgur.com/5lWSNnd.png) [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons) - ![](http://i.imgur.com/xudiwx0.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst) - ![](http://i.imgur.com/qdbuDlV.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature) - ![](http://i.imgur.com/Pg8PO6i.png) [Lowered Starting Health](https://github.com/Glitchfiend/ToughAsNails/wiki/Lowered-Starting-Health)
 
 **Blocks:** ![](http://i.imgur.com/dsjwUMZ.png) [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor) - ![](http://i.imgur.com/ssFvDS2.png) [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire) - ![](http://i.imgur.com/K5bVCfx.png) [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 
