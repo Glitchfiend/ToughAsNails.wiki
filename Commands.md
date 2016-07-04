@@ -8,4 +8,4 @@ Accepted season names: _early_spring, mid_spring, late_spring, early_summer, mid
 
 **/tan settemp ____** - Sets the player's temperature.  Value must be between 0 and 25
 
-**/tan coildebug** - Enables heating/cooling coil debugging.  When you turn a heating/cooling coil on, it will show fireballs in spaces where the coil is active.
+**/tan coildebug** - Enables [heating/cooling coil](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils) debugging.  When you turn a heating/cooling coil on, it will show fireballs in spaces where the coil is active.
