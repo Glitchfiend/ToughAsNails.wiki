@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/rPRlj14.png)
 
  - **Dirty Water Canteen (x1 Use):** ![](http://i.imgur.com/DlhGIuT.png) (1.5)
- - **Filtered Water Canteen:** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
+ - **Filtered Water Canteen (x1 Use):** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
 
 The canteen is a basic [thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)-restoring item.  You can use it on water blocks by right clicking, and it will fill the canteen up with dirty water.
 
