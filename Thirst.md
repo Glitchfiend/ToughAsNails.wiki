@@ -12,7 +12,7 @@ In addition, potions and buckets of milk also restore thirst.  Here is a full li
 
  - **Dirty Water Canteen (x1 Use):** ![](http://i.imgur.com/DlhGIuT.png) (1.5)
  - **Dirty Water Bottle:** ![](http://i.imgur.com/DlhGIuT.png) (1.5)
- - **Filtered Water Canteen:** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
+ - **Filtered Water Canteen (x1 Use):** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
  - **Filtered Water Bottle:** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
  - **Milk Bucket:** ![](http://i.imgur.com/MS8GOZ0.png) (3)
  - **Water Bottle:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
