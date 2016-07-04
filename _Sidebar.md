@@ -6,9 +6,9 @@
 
 **Features**
 
-![](http://i.imgur.com/GC3NG5X.png) [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons)  
+![](http://i.imgur.com/5lWSNnd.png) [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons)  
 ![](http://i.imgur.com/xudiwx0.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)  
-![](http://i.imgur.com/01K5PtD.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)  
+![](http://i.imgur.com/qdbuDlV.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)  
 ![](http://i.imgur.com/xHHaPOc.png) [Lowered Starting Health](https://github.com/Glitchfiend/ToughAsNails/wiki/Lowered-Starting-Health)
 
 **Blocks**
