@@ -62,7 +62,11 @@
 
 ![](http://i.imgur.com/K1PeJdy.png)
 
-### Filtered Water
+### Filtered Water Canteen
+
+![](http://i.imgur.com/8GSZ5Gt.png)
+
+### Filtered Water Bottle
 
 ![](http://i.imgur.com/HgGY1ia.png)
 
