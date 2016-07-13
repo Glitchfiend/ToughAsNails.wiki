@@ -38,7 +38,7 @@
 ![](http://i.imgur.com/9pMSb1W.png) [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)  
 ![](http://i.imgur.com/C94fvRr.png) [Jelled Slime Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime-Armor)
 
-**Entities**
+**Mobs**
 
 ![](http://i.imgur.com/dlD0ChZ.png) [Freeze](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze)  
 
