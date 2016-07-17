@@ -15,7 +15,7 @@
 
 ![](http://i.imgur.com/dsjwUMZ.png) [Season Sensor](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Sensor)  
 ![](http://i.imgur.com/ssFvDS2.png) [Campfire](https://github.com/Glitchfiend/ToughAsNails/wiki/Campfire)  
-![](http://i.imgur.com/LkHJ9xp.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector)
+![](http://i.imgur.com/LkHJ9xp.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector)  
 ![](http://i.imgur.com/K5bVCfx.png) [Heating & Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 
 **Items**
