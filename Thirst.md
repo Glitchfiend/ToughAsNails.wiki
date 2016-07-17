@@ -6,9 +6,9 @@ The Thirst status effect will make your thirst drop at a faster rate, similar to
 
 To prevent this, you can collect water with glass bottles, and filter/clean it.  All water collected by water bottles will be [dirty at the start, and you must filter it](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles) with a [charcoal filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter) before you can clean it by boiling it in a furnace.
 
-You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices) with clean water, sugar, and various fruits/vegetables.  They restore more thirst than water, so it's a great option if you plan on travelling or won't be near water for a while.
-
 Another way to get clean water is with a [rain collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector).  They will fill up gradually when it rains, and any water collected from them will be clean.
+
+You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices) with clean water, sugar, and various fruits/vegetables.  They restore more thirst than water, so it's a great option if you plan on travelling or won't be near water for a while.
 
 In addition, potions and buckets of milk also restore thirst.  Here is a full list of items that can restore thirst, as well as how much they restore:
 
