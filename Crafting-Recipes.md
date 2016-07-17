@@ -23,6 +23,10 @@
 
 ![](http://i.imgur.com/WI2pAH3.png)
 
+### Rain Collector
+
+![](http://i.imgur.com/udMk0An.png)
+
 ### Heating Coil
 
 ![](http://i.imgur.com/NnJrzcG.png)
