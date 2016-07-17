@@ -2,6 +2,7 @@
 
  - **Dirty Water Canteen (x1 Use):** ![](http://i.imgur.com/DlhGIuT.png) (1.5)
  - **Filtered Water Canteen (x1 Use):** ![](http://i.imgur.com/5yEr6Nd.png) (2.5)
+ - **Clean Water Canteen (x1 Use):** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
 
 The canteen is a basic [thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)-restoring item.  You can use it on water blocks by right clicking, and it will fill the canteen up with dirty water.  Canteens can also be used on cauldrons and [rain collectors](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector).  Cauldrons will always give dirty water, but rain collectors will give clean water instead.
 
