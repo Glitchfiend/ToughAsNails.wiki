@@ -6,7 +6,7 @@ Note: Charcoal filters can only be crafted with actual charcoal.  Coal cannot be
 
 ## Crafting Recipe
 
-![](http://i.imgur.com/oI282tE.png)
+![](https://i.imgur.com/HlJvxJ6.png)
 
 ## Recipes Used In
 
