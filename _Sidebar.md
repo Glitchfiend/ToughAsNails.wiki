@@ -9,7 +9,6 @@
 ![](http://i.imgur.com/5lWSNnd.png) [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons)  
 ![](http://i.imgur.com/xudiwx0.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)  
 ![](http://i.imgur.com/qdbuDlV.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)  
-![](http://i.imgur.com/Pg8PO6i.png) [Lowered Starting Health](https://github.com/Glitchfiend/ToughAsNails/wiki/Lowered-Starting-Health)
 
 **Blocks**
 
@@ -23,7 +22,6 @@
 ![](http://i.imgur.com/Ge0doVV.png) [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)  
 ![](http://i.imgur.com/aybSO4r.png) [Season Clock](https://github.com/Glitchfiend/ToughAsNails/wiki/Season-Clock)  
 ![](http://i.imgur.com/uRWPxk3.png) [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
-![](http://i.imgur.com/mMekZM5.png) [Lifeblood Crystal](https://github.com/Glitchfiend/ToughAsNails/wiki/Lifeblood-Crystal)  
 ![](http://i.imgur.com/Le8bgIG.png) [Charcoal Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter)  
 ![](http://i.imgur.com/xUynxZ4.png) [Ice Cube](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cube)  
 ![](http://i.imgur.com/do8bZLV.png) [Ice Charge](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Charge)  
