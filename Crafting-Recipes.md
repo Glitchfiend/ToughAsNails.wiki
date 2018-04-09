@@ -15,10 +15,6 @@
 # Blocks
 [Return to top](#top)
 
-### Season Sensor
-
-![](http://i.imgur.com/WvEQJfp.png)
-
 ### Campfire
 
 ![](http://i.imgur.com/WI2pAH3.png)
@@ -41,10 +37,6 @@
 ### Thermometer
 
 ![](http://i.imgur.com/AeF7FF7.png)
-
-### Season Clock
-
-![](http://i.imgur.com/WTwW01n.png)
 
 ### Canteen
 
