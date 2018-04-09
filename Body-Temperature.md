@@ -7,7 +7,6 @@ Below is a full list of things that can affect your body temperature:
 - [Heating/Cooling Coils](https://github.com/Glitchfiend/ToughAsNails/wiki/Heating-&-Cooling-Coils)
 - Sprinting
 - Armor
-- [Seasons](https://github.com/Glitchfiend/ToughAsNails/wiki/Seasons)
 - Time of Day
 - Weather
 - Wetness
