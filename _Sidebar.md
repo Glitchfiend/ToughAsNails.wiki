@@ -25,6 +25,7 @@
 ![](http://i.imgur.com/KYjExfd.png) [Magma Shard](https://github.com/Glitchfiend/ToughAsNails/wiki/Magma-Shard)  
 ![](http://i.imgur.com/7d9NL5q.png) [Jelled Slime](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime)  
 ![](http://i.imgur.com/JRbMtPS.png) [Purified Water Bottle](https://github.com/Glitchfiend/ToughAsNails/wiki/Purified-Water-Bottle)  
+![](https://i.imgur.com/5U9NrRp.png) [Purified Water Bucket](https://github.com/Glitchfiend/ToughAsNails/wiki/Purified-Water-Bucket)  
 ![](http://i.imgur.com/UXc3Epl.png) [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)  
 ![](http://i.imgur.com/zUqW5eI.png) [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
 
