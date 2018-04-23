@@ -18,7 +18,7 @@
 
 **Items**
 
-![](https://i.imgur.com/mSTVAmP.png) [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)  
+![](http://i.imgur.com/mSTVAmP.png) [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)  
 ![](http://i.imgur.com/uRWPxk3.png) [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
 ![](http://i.imgur.com/Le8bgIG.png) [Charcoal Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter)  
 ![](http://i.imgur.com/xUynxZ4.png) [Ice Cube](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cube)  
