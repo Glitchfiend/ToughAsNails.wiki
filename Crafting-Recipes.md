@@ -58,7 +58,7 @@
 
 ![](http://i.imgur.com/K1PeJdy.png)
 
-### Filtered Water Canteen
+### Purified Water Canteen
 
 ![](http://i.imgur.com/8GSZ5Gt.png)
 
