@@ -7,7 +7,3 @@ Ice cubes are mainly only used in other crafting recipes.  They are randomly har
 ### Jelled Slime
 
 ![](http://i.imgur.com/oUKY0Cs.png)
-
-### Ice Charge
-
-![](http://i.imgur.com/XKEMz0B.png)
