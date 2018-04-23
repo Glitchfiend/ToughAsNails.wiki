@@ -10,10 +10,10 @@ Note: Charcoal filters can only be crafted with actual charcoal.  Coal cannot be
 
 ## Recipes Used In
 
-### Filtered Water Canteen
+### Purified Water Canteen
 
 ![](http://i.imgur.com/8GSZ5Gt.png)
 
-### Filtered Water Bottle
+### Purified Water Bottle
 
-![](http://i.imgur.com/HgGY1ia.png)
+![](https://i.imgur.com/m1DNMvA.png)
