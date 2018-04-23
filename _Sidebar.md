@@ -25,7 +25,7 @@
 ![](http://i.imgur.com/2RUA3vk.png) [Freeze Rod](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Rod)  
 ![](http://i.imgur.com/Tb7WK8E.png) [Freeze Powder](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Powder)  
 ![](http://i.imgur.com/7d9NL5q.png) [Jelled Slime](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime)  
-![](http://i.imgur.com/jwmiI0x.png) [Dirty & Filtered Water Bottles](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles)  
+![](http://i.imgur.com/jwmiI0x.png) [Dirty Water Bottle](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-Water-Bottle)  
 ![](http://i.imgur.com/UXc3Epl.png) [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)  
 ![](http://i.imgur.com/zUqW5eI.png) [Potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions)
 
