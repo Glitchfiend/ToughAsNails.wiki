@@ -13,6 +13,6 @@ Canteens can be be drank from 3 times before they need to be filled again.  Each
 
 ## Recipes Used In
 
-### Filtered Water Canteen
+### Purified Water Canteen
 
 ![](http://i.imgur.com/8GSZ5Gt.png)
