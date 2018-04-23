@@ -4,7 +4,7 @@ The [canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteens) is the 
 
 The Thirst status effect will make your thirst drop at a faster rate, similar to the Hunger effect that can occur from eating uncooked foods and other items.
 
-To prevent this, you can collect water with glass bottles, and filter/clean it.  All water collected by water bottles will be [dirty at the start, and you must filter it](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-&-Filtered-Water-Bottles) with a [charcoal filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter) before you can clean it by boiling it in a furnace.
+To prevent this, you must filter the water.  All water collected by water bottles/canteens will be [dirty at the start, and you must filter it](https://github.com/Glitchfiend/ToughAsNails/wiki/Dirty-Water-Bottle) with a [charcoal filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter), or boil it in a furnace.
 
 Another way to get clean water is with a [rain collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector).  They will fill up gradually when it rains, and any water collected from them will be clean.
 
