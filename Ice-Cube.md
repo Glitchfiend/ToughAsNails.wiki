@@ -8,6 +8,10 @@ Ice Cubes are mainly only used in other crafting recipes.  They are randomly har
 
 ![](https://i.imgur.com/Rd2RwBT.png)
 
+### Ice Block
+
+![](https://i.imgur.com/yDunie2.png)
+
 ### Jelled Slime
 
 ![](http://i.imgur.com/oUKY0Cs.png)
