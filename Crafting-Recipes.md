@@ -25,11 +25,11 @@
 
 ### Heating Coil
 
-![](http://i.imgur.com/NnJrzcG.png)
+![](https://i.imgur.com/qXUHYbl.png)
 
 ### Cooling Coil
 
-![](http://i.imgur.com/naz6dXP.png)
+![](https://i.imgur.com/Rd2RwBT.png)
 
 # Items
 [Return to top](#top)
@@ -49,14 +49,6 @@
 ### Jelled Slime
 
 ![](http://i.imgur.com/oUKY0Cs.png)
-
-### Ice Charge
-
-![](http://i.imgur.com/XKEMz0B.png)
-
-### Freeze Powder
-
-![](http://i.imgur.com/K1PeJdy.png)
 
 ### Purified Water Canteen
 
@@ -116,11 +108,11 @@
 
 ### Potion of Heat Resistance
 
-![](http://i.imgur.com/cnVoNuo.png)
+![](https://i.imgur.com/VSz0MyZ.png)
 
 ### Potion of Cold Resistance
 
-![](http://i.imgur.com/3P3UV0m.png)
+![](https://i.imgur.com/VyWxQan.png)
 
 # Armor
 [Return to top](#top)
