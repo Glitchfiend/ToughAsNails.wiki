@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/wESGadU.png)  ![](http://i.imgur.com/cHjq5P0.png)
 
- - **Potion:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
+ - **Potion:** ![](https://i.imgur.com/maEPXZf.png) (2)
 
 Two types of potions can be brewed in Tough As Nails.  The Potion of Heat Resistance, and the Potion of Cold Resistance.  As their names imply, they are used to protect the player from [hypothermia and hyperthermia](https://github.com/Glitchfiend/ToughAsNails/wiki/Hypothermia-&-Hyperthermia) via the [Heat Resistance/Cold Resistance status effect](https://github.com/Glitchfiend/ToughAsNails/wiki/Cold-&-Heat-Resistance).
 
@@ -10,8 +10,8 @@ When active, the player cannot get hypothermia/hyperthermia, but if it wears off
 
 ### Potion of Heat Resistance
 
-![](http://i.imgur.com/cnVoNuo.png)
+![](https://i.imgur.com/VSz0MyZ.png)
 
 ### Potion of Cold Resistance
 
-![](http://i.imgur.com/3P3UV0m.png)
+![](https://i.imgur.com/VyWxQan.png)
