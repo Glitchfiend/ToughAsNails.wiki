@@ -12,10 +12,10 @@ In addition, potions and buckets of milk also restore thirst.  Here is a full li
 
  - **Water Canteen (x1 Use):** ![](https://i.imgur.com/LZgyILv.png) (1.5)
  - **Water Bottle:** ![](https://i.imgur.com/LZgyILv.png) (1.5)
+ - **Potion:** ![](https://i.imgur.com/maEPXZf.png) (2)
  - **Milk Bucket:** ![](http://i.imgur.com/MS8GOZ0.png) (3)
  - **Purified Water Canteen (x1 Use):** ![](http://i.imgur.com/MS8GOZ0.png) (3)
  - **Purified Bottle:** ![](http://i.imgur.com/MS8GOZ0.png) (3)
- - **Potion:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
  - **Pumpkin Juice:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
  - **Apple Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
  - **Carrot Juice:** ![](http://i.imgur.com/ABdWLxn.png) (4)
