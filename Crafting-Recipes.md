@@ -62,11 +62,11 @@
 
 ![](http://i.imgur.com/8GSZ5Gt.png)
 
-### Water Bottle
+### Purified Water Bottle
 
-![](https://i.imgur.com/xzU7j6I.png)
+![](https://i.imgur.com/m1DNMvA.png)
 
-![](https://i.imgur.com/6gYqILL.png)
+![](https://i.imgur.com/8ZanomY.png)
 
 # Juices
 [Return to top](#top)
