@@ -62,13 +62,11 @@
 
 ![](http://i.imgur.com/8GSZ5Gt.png)
 
-### Filtered Water Bottle
-
-![](http://i.imgur.com/HgGY1ia.png)
-
 ### Water Bottle
 
-![](http://i.imgur.com/h048Rrm.png)
+![](https://i.imgur.com/xzU7j6I.png)
+
+![](https://i.imgur.com/6gYqILL.png)
 
 # Juices
 [Return to top](#top)
