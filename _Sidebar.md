@@ -21,9 +21,7 @@
 ![](http://i.imgur.com/uRWPxk3.png) [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
 ![](http://i.imgur.com/Le8bgIG.png) [Charcoal Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter)  
 ![](http://i.imgur.com/xUynxZ4.png) [Ice Cube](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cube)  
-![](http://i.imgur.com/do8bZLV.png) [Ice Charge](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Charge)  
-![](http://i.imgur.com/2RUA3vk.png) [Freeze Rod](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Rod)  
-![](http://i.imgur.com/Tb7WK8E.png) [Freeze Powder](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze-Powder)  
+![](http://i.imgur.com/KYjExfd.png) [Magma Shard](https://github.com/Glitchfiend/ToughAsNails/wiki/Magma-Shard)  
 ![](http://i.imgur.com/7d9NL5q.png) [Jelled Slime](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime)  
 ![](http://i.imgur.com/JRbMtPS.png) [Purified Water Bottle](https://github.com/Glitchfiend/ToughAsNails/wiki/Purified-Water-Bottle)  
 ![](http://i.imgur.com/UXc3Epl.png) [Juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices)  
@@ -33,10 +31,6 @@
 
 ![](http://i.imgur.com/9pMSb1W.png) [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)  
 ![](http://i.imgur.com/C94fvRr.png) [Jelled Slime Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Jelled-Slime-Armor)
-
-**Mobs**
-
-![](http://i.imgur.com/dlD0ChZ.png) [Freeze](https://github.com/Glitchfiend/ToughAsNails/wiki/Freeze)  
 
 **Status Effects**
 
