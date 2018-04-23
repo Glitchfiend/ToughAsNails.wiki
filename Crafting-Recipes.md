@@ -73,43 +73,43 @@
 
 ### Apple Juice
 
-![](http://i.imgur.com/z6LKMsZ.png)
+![](https://i.imgur.com/nR5igpt.png)
 
 ### Beetroot Juice
 
-![](http://i.imgur.com/ruXYTpP.png)
+![](https://i.imgur.com/vE1VCdn.png)
 
 ### Cactus Juice
 
-![](http://i.imgur.com/jnFP8fY.png)
+![](https://i.imgur.com/hamlNUQ.png)
 
 ### Carrot Juice
 
-![](http://i.imgur.com/UtB1hSC.png)
+![](https://i.imgur.com/5JIotlc.png)
 
 ### Chorus Fruit Juice
 
-![](http://i.imgur.com/KrHE7MS.png)
+![](https://i.imgur.com/daYio5e.png)
 
 ### Glistering Melon Juice
 
-![](http://i.imgur.com/RiQJPUb.png)
+![](https://i.imgur.com/n8cp0sU.png)
 
 ### Golden Apple Juice
 
-![](http://i.imgur.com/oC66Djh.png)
+![](https://i.imgur.com/8t50rV5.png)
 
 ### Golden Carrot Juice
 
-![](http://i.imgur.com/5mZXbeS.png)
+![](https://i.imgur.com/KCyxLxi.png)
 
 ### Melon Juice
 
-![](http://i.imgur.com/Hs6bhxC.png)
+![](https://i.imgur.com/KfoyIKL.png)
 
 ### Pumpkin Juice
 
-![](http://i.imgur.com/qBhNvAB.png)
+![](https://i.imgur.com/EUflN4v.png)
 
 # Potions
 [Return to top](#top)
