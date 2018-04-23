@@ -44,7 +44,7 @@
 
 ### Thermometer
 
-![](http://i.imgur.com/AeF7FF7.png)
+![](https://i.imgur.com/J76q8m8.png)
 
 ### Canteen
 
