@@ -10,8 +10,6 @@ Below is a full list of things that can affect your body temperature:
 - Time of Day
 - Weather
 - Wetness
-
-
 - *Seasons via **[Serene Seasons](https://minecraft.curseforge.com/projects/serene-seasons)***
 
 Your body temperature is displayed by the orb in the middle of the HUD, between health and hunger.  The color shifts from blue, to gray, to orange, depending on the temperature, and an up/down arrow animation will appear whenever the temperature changes.  At the far ends of the temperature scale, the icon will change to a snowflake/flame, letting you know that you are close to [hypothermia/hyperthermia](https://github.com/Glitchfiend/ToughAsNails/wiki/Hypothermia-&-Hyperthermia).
