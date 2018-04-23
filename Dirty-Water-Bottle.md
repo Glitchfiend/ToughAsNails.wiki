@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/v5mitmL.png)
 
 
- - **Dirty Water Bottle:** ![](https://i.imgur.com/7uwQBYr.png) (1.5)
+ - **Dirty Water Bottle:** ![](https://i.imgur.com/LZgyILv.png) (1.5)
 
 When using a glass bottle on water blocks in Tough As Nails, you receive a dirty water bottle instead of a clean water bottle.  Dirty water bottles can be drank to restore 1.5 thirst points, and have a 75% chance of giving the [Thirst status effect](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect).
 
