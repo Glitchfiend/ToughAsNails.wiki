@@ -7,12 +7,10 @@ When using a glass bottle on water blocks in Tough As Nails, you receive a dirty
 
 You can use a [Charcoal Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Charcoal-Filter) or boil dirty water bottles in furnaces to get regular, clean water bottles, which can go on to be used for [potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions), [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices), and other things they're normally used for.
 
-## Crafting Recipe
-
-![](http://i.imgur.com/HgGY1ia.png)
-
 ## Recipes Used In
 
 ### Water Bottle
 
-![](http://i.imgur.com/h048Rrm.png)
+![](https://i.imgur.com/xzU7j6I.png)
+
+![](https://i.imgur.com/6gYqILL.png)
