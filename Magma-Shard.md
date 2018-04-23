@@ -1,4 +1,4 @@
-![](http://i.imgur.com/KmoF9U0.png)
+![](https://i.imgur.com/NbLAl1U.png)
 
 Magma Shards are mainly only used in other crafting recipes.  They are randomly harvested from Magma blocks upon being broken.
 
