@@ -11,7 +11,7 @@
  - **Glistering Melon Juice:** ![](http://i.imgur.com/lVoBkYp.png) (8)
  - **Golden Apple Juice:** ![](http://i.imgur.com/abhc55X.png) (10)
 
-Juices are the best drinks available in Tough As Nails.  They restore more thirst than most other drinks, but require clean water to craft, as well as sugar, and whatever fruit/vegetable you're using.
+Juices are the best drinks available in Tough As Nails.  They restore more thirst than most other drinks, but require [purified water](https://github.com/Glitchfiend/ToughAsNails/wiki/Purified-Water-Bottle) to craft, as well as sugar, and whatever fruit/vegetable you're using.
 
 ## Crafting Recipes
 
