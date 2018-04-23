@@ -68,6 +68,10 @@
 
 ![](https://i.imgur.com/8ZanomY.png)
 
+### Purified Water Bucket
+
+![](https://i.imgur.com/XHzvSzL.png)
+
 # Juices
 [Return to top](#top)
 
