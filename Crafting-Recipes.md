@@ -31,6 +31,14 @@
 
 ![](https://i.imgur.com/Rd2RwBT.png)
 
+### Ice Block
+
+![](https://i.imgur.com/yDunie2.png)
+
+### Magma Block
+
+![](https://i.imgur.com/bE6xiwp.png)
+
 # Items
 [Return to top](#top)
 
