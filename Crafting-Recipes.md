@@ -21,7 +21,7 @@
 
 ### Rain Collector
 
-![](http://i.imgur.com/udMk0An.png)
+![](https://i.imgur.com/uTUKwRg.png)
 
 ### Heating Coil
 
