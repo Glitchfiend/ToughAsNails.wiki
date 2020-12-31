@@ -6,13 +6,13 @@
 
 ![](http://i.imgur.com/xudiwx0.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)  
 
+**Rain Collector**
+
+![](http://i.imgur.com/xudiwx0.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain_Collector)  
+
 **Items**
 
-
-
-**Armor**
-
-
+![](http://i.imgur.com/xudiwx0.png) [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
 
 **Status Effects**
 
