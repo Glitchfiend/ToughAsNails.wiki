@@ -6,7 +6,7 @@
 
 ![](http://i.imgur.com/xudiwx0.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)  
 
-**Rain Collector**
+**Blocks**
 
 ![](http://i.imgur.com/xudiwx0.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain_Collector)  
 
