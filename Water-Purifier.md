@@ -1,0 +1,1 @@
+**Water Purifiers** allow you to purify water in **Canteens** or **Bottles**.  To use them, you must place **Charcoal** in the bottom slot (Only charcoal, not regular coal), and a canteen or bottle in the top slot.
