@@ -6,5 +6,5 @@ While under the effects of it, your [thirst level](https://github.com/Glitchfien
 
 [Purified water](https://github.com/Glitchfiend/ToughAsNails/wiki/Purified-Water-Bottle), as well as [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices), milk, and [potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions), do not have any chance of giving the Thirst status effect.
 
-![](http://i.imgur.com/CnyF23m.png)
+![](http://i.imgur.com/CnyF23m.png)  
 _The player under the effects of thirst_
