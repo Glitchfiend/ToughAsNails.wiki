@@ -14,7 +14,7 @@
 
 **Items**
 
-![](http://i.imgur.com/xudiwx0.png) [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
+![](https://i.imgur.com/DNo1kgK.png) [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
 ![](http://i.imgur.com/xudiwx0.png) [Leaf Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor)  
 ![](http://i.imgur.com/xudiwx0.png) [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)  
 
