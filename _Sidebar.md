@@ -9,8 +9,8 @@
 
 **Blocks**
 
-![](http://i.imgur.com/xudiwx0.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector)  
-![](http://i.imgur.com/xudiwx0.png) [Water Purifier](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier)  
+![](https://i.imgur.com/ya7GA9D.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector)  
+![](https://i.imgur.com/6aVoX9O.png) [Water Purifier](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier)  
 
 **Items**
 
