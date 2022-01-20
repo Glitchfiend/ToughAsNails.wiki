@@ -20,7 +20,7 @@
 
 **Status Effects**
 
-![](http://i.imgur.com/ejVqcW6.png) [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency)  
-![](http://i.imgur.com/ejVqcW6.png) [Ice Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Resistance)  
-![](http://i.imgur.com/ejVqcW6.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)  
-![](http://i.imgur.com/ejVqcW6.png) [Hydration](https://github.com/Glitchfiend/ToughAsNails/wiki/Hydration-Effect)  
+![](https://i.imgur.com/gcPLLhX.png) [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency)  
+![](https://i.imgur.com/1UcGB1X.png) [Ice Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Resistance)  
+![](https://i.imgur.com/wU6V7Gn.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)  
+![](https://i.imgur.com/SzcaocU.png) [Hydration](https://github.com/Glitchfiend/ToughAsNails/wiki/Hydration-Effect)  
