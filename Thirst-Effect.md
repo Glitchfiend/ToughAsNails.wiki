@@ -1,4 +1,4 @@
-![](http://i.imgur.com/o1vzVtr.png)
+![](https://i.imgur.com/xpQA5Jf.png)
 
 The Thirst status effect isn't lethal, but it is something you want to try to prevent.  When drinking impure water from a [canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen) or bottle, you have a chance of receiving the Thirst status effect.
 
