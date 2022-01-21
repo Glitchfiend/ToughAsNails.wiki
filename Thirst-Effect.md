@@ -1,10 +1,8 @@
 ![](https://i.imgur.com/xpQA5Jf.png)
 
-The Thirst status effect isn't lethal, but it is something you want to try to prevent.  When drinking impure water from a [canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen) or bottle, you have a chance of receiving the Thirst status effect.
+The **Thirst** effect isn't lethal, but it is something you want to try to prevent.  When drinking impure water from a [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen) or bottle, you have a chance of receiving the Thirst status effect.
 
 While under the effects of it, your [thirst level](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst) will drop faster than normal.  This is similar to the Hunger status effect that can be obtained from eating uncooked meats and other things.
-
-[Purified water](https://github.com/Glitchfiend/ToughAsNails/wiki/Purified-Water-Bottle), as well as [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices), milk, and [potions](https://github.com/Glitchfiend/ToughAsNails/wiki/Potions), do not have any chance of giving the Thirst status effect.
 
 ![](http://i.imgur.com/CnyF23m.png)  
 _The player under the effects of thirst_
