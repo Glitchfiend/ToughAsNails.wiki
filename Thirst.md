@@ -12,12 +12,11 @@ You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/w
 
 In addition, potions and buckets of milk also restore thirst.  Here is a full list of items that can restore thirst, as well as how much they restore:
 
- - **Water Source (x1 Drink):** ![](https://i.imgur.com/LZgyILv.png) (1.5)
+ - **Dirty Water Canteen (x1 Use):** ![](https://i.imgur.com/LZgyILv.png) (1.5)
+ - **Dirty Water Bottle:** ![](https://i.imgur.com/LZgyILv.png) (1.5)
  - **Water Canteen (x1 Use):** ![](https://i.imgur.com/LZgyILv.png) (1.5)
- - **Water Bottle:** ![](https://i.imgur.com/LZgyILv.png) (1.5)
- - **Potion:** ![](https://i.imgur.com/maEPXZf.png) (2)
+ - **Water Bottle/Potion:** ![](https://i.imgur.com/LZgyILv.png) (1.5)
  - **Milk Bucket:** ![](http://i.imgur.com/MS8GOZ0.png) (3)
- - **Purified Water Source (x1 Drink):** ![](http://i.imgur.com/MS8GOZ0.png) (3)
  - **Purified Water Canteen (x1 Use):** ![](http://i.imgur.com/MS8GOZ0.png) (3)
  - **Purified Water Bottle:** ![](http://i.imgur.com/MS8GOZ0.png) (3)
  - **Pumpkin Juice:** ![](http://i.imgur.com/NdG9mK3.png) (3.5)
