@@ -8,7 +8,7 @@ The Thirst status effect will make your thirst drop at a faster rate, similar to
 
 Another way to get purified water is with a [rain collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector).  They will fill up gradually when it rains, and any water collected from them will be purified.
 
-You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices) with purified water, sugar, and various fruits/vegetables.  They restore more thirst than purified water, so it's a great option if you plan on travelling or won't be near water for a while.
+You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/wiki/Juices) with purified water, sugar, and various fruits.  They restore more thirst than purified water, and can be stacked up to 16 bottles, so it's a great option if you plan on travelling or won't be near water for a while.
 
 In addition, potions and buckets of milk also restore thirst.  Here is a full list of items that can restore thirst, as well as how much they restore:
 
