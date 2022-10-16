@@ -2,7 +2,7 @@ Thirst is one of the major components of Tough As Nails.  It's similar to hunger
 
 The [canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteens) is a basic item for restoring thirst.  It can be crafted with just 6 pieces of leather, making it ideal for early-game survival.  Glass bottles can also be used to collect water, however, water collected with the canteen/glass bottles will be impure, and will have a chance of giving the [Thirst status effect](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect).
 
-The Thirst status effect will make your thirst drop at a faster rate, similar to the Hunger effect that can occur from eating uncooked foods and other items.  To prevent this, you must purify water bottles/canteens with a [Water Filter](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Filter).
+The Thirst status effect will make your thirst drop at a faster rate, similar to the Hunger effect that can occur from eating uncooked foods and other items.  To prevent this, you must purify water bottles/canteens with a [Water Purifier](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier).
 
 Another way to get purified water is with a [rain collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector).  They will fill up gradually when it rains, and any water collected from them will be purified.
 
