@@ -1,0 +1,1 @@
+Wool armor can be crafted using wool, and offers protection from cold.
