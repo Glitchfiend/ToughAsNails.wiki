@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/fsd8eV7.png)
 
-**Climate Clemency** is a status effect that is only granted upon spawning in a new world.  It will neutralize your **body temperature** for a certain amount of time (5 minutes by default), allowing you to get your bearings without immediately being subjected to harmful effects.
+**Climate Clemency** is a status effect that is only granted upon spawning in a new world.  It will neutralize your **body temperature** for 5 minutes, allowing you to get your bearings without immediately being subjected to harmful effects.
 
 (_**NOTE:** You can change the duration of Climate Clemency in the configuration settings!  Setting it to 0 will disable the effect from being granted._)
 
