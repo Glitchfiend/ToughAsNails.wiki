@@ -1,7 +1,5 @@
 **[Home](https://github.com/Glitchfiend/ToughAsNails/wiki)**
 
-**[Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)**
-
 **Features**
 
 ![](https://i.imgur.com/QtrXbFy.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)  
