@@ -1,1 +1,1 @@
-Wool armor can be crafted using wool, and offers protection from cold.
+Wool armor can be crafted using wool, and offers protection from Hypothermia.
