@@ -6,6 +6,6 @@
 
 Here you can find crafting recipes, information about core features of the mod, and more!
 
-**Please note that at this time the information on the wiki is somewhat outdated. We'll be updating this properly once the 1.16/1.17 version of the mod is out of an alpha state.**
+**Please note that some information may be outdated or inaccurate.  Please report any issues with the wiki on our Discord server.**
 
 ## Check the sidebar to get started! -->
