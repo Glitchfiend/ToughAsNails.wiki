@@ -12,6 +12,9 @@
 
 **Items**
 
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/thermometer_10.png) [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)  
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/ice_cream.png) [Ice Cream](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cream)  
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/charc_os.png) [Charc-O's](https://github.com/Glitchfiend/ToughAsNails/wiki/Charc-Os)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/leather_water_canteen.png) [Canteens](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/melon_juice.png) [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)  
 ![](https://i.imgur.com/NS1NYSe.png) [Leaf Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor)  
@@ -22,5 +25,5 @@
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/climate_clemency.png) [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/ice_resistance.png) [Ice Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Resistance)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/thirst.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)  
-![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/internal_chill.png) [Hydration](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill)  
-![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/internal_chill.png) [Hydration](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth)  
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/internal_chill.png) [Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill)  
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/internal_warmth.png) [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth)  
