@@ -1,1 +1,1 @@
-**Rain Collectors** are useful blocks that slowly collect purified water when it rains.  The purified water can be taken with a **Canteen** or **Bottle**.
+**Rain Collectors** are useful blocks that slowly collect purified water when it rains (And also very slowly when it snows).  The purified water can be taken with a **Canteen** or **Bottle**.
