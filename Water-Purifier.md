@@ -3,14 +3,14 @@
 # Usage
 When used, the interface of the water purifier displays two input slots and one output slot.
 
-The top input slot accepts unpurified items including canteens and bottles. Once dirty water has been purified into regular water, it can be purified again to produce purified water.
+The top input slot accepts unpurified items including canteens and bottles. Once dirty water has been filtered into regular water, it can be filtered again into purified water.
 
-The bottom input slot accepts filters which are consumed during the purification process. The number of items that can be purified depends on the type of filter used. Filter items include:
+The bottom input slot accepts filtering items which are consumed during the filtering process. The number of items that can be filtered depends on the filtering item used. Filtering items include:
 
-* Short grass
+* Short Grass
 * Paper
 * Gravel
 * Sand
 * Charcoal
-* Prismarine crystals
-* Heart of the sea
+* Prismarine Crystals
+* Heart of the Sea
