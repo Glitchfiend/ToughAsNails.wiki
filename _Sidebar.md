@@ -7,6 +7,8 @@
 
 **Blocks**
 
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/thermoregulator_top.png) [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)  
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/thermoregulator_top.png) [Temperature Gauge](https://github.com/Glitchfiend/ToughAsNails/wiki/Temperature-Gauge)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/rain_collector_side.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/water_purifier_front.png) [Water Purifier](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier)  
 
