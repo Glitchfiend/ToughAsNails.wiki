@@ -8,7 +8,7 @@
 **Blocks**
 
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/thermoregulator_top.png) [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)  
-![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/thermoregulator_top.png) [Temperature Gauge](https://github.com/Glitchfiend/ToughAsNails/wiki/Temperature-Gauge)  
+![](https://i.imgur.com/JrPpVKg.png) [Temperature Gauge](https://github.com/Glitchfiend/ToughAsNails/wiki/Temperature-Gauge)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/rain_collector_side.png) [Rain Collector](https://github.com/Glitchfiend/ToughAsNails/wiki/Rain-Collector)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/block/water_purifier_front.png) [Water Purifier](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier)  
 
@@ -20,7 +20,7 @@
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/leather_water_canteen.png) [Canteens](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/melon_juice.png) [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)  
 ![](https://i.imgur.com/NS1NYSe.png) [Leaf Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor)  
-![](https://i.imgur.com/Apb1EnQ.png) [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)  
+![](https://i.imgur.com/ETGBzYY.png) [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)  
 
 **Status Effects**
 
