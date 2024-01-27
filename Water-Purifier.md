@@ -1,4 +1,4 @@
-**Water Purifiers** are utility blocks used to filter [canteens](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen) and water bottles as part of the [thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst) system.
+The **Water Purifier** is a utility block used to filter [canteens](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen) and water bottles as part of the [thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst) system.
 
 # Usage
 When used, the interface of the water purifier displays two input slots and one output slot.
