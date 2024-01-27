@@ -1,1 +1,1 @@
-asdf
+**Internal Warmth** is a status effect that can be obtained when consuming items that are tagged as **heating consumable items**, such as [Charc-O's](https://github.com/Glitchfiend/ToughAsNails/wiki/Charc%E2%80%90O's).  When active, your body temperature will instantly be raise by 1 level if it is neutral or lower.
