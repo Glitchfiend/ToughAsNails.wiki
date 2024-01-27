@@ -16,7 +16,7 @@
 
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/thermometer_10.png) [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/ice_cream.png) [Ice Cream](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cream)  
-![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/charc_os.png) [Charc-O's](https://github.com/Glitchfiend/ToughAsNails/wiki/Charc-Os)  
+![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/charc_os.png) [Charc-O's](https://github.com/Glitchfiend/ToughAsNails/wiki/Charc%E2%80%90O's)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/leather_water_canteen.png) [Canteens](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/item/melon_juice.png) [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)  
 ![](https://i.imgur.com/NS1NYSe.png) [Leaf Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor)  
