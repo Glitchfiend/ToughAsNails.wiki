@@ -7,7 +7,7 @@ The top input slot accepts unpurified items including canteens and bottles. Once
 
 The bottom input slot accepts filtering items which are consumed during the filtering process. The number of items that can be filtered depends on the filtering item used.
 
-## Filtering Items:
+## Filtering Items (Worst to Best):
 
 * Short Grass
 * Paper
