@@ -1,0 +1,1 @@
+Ice Cream is a non-nutritional food item that does not restore hunger or saturation, but provides the player with the Internal Chill effect upon consuming it.
