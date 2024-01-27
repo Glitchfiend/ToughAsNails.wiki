@@ -1,1 +1,1 @@
-Ice Cream is a non-nutritional food item that does not restore hunger or saturation, but provides the player with the [Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) effect upon consuming it.
+Ice Cream is a non-nutritional food item that does not restore hunger or saturation, but temporarily provides the player with the [Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) effect upon consuming it.
