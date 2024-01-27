@@ -1,6 +1,6 @@
 The **Thermoregulator** is a utility block that allows you to heat, cool, or neutralize a large, enclosed space.  It must be fueled with cooling or heating fuel items, which will be consumed over time.  If *both* cooling and heating fuel is present, the Thermoregulator will *neutralize* the temperature in the affected space.
 
-The Thermoregulator does not require redstone power to work, but it can be disabled with a redstone signal.
+The Thermoregulator does not require redstone power to work, but it can be disabled with a redstone signal.  Additionally, you can use the temperature debugging visualizer by pressing F3 + 7 to see the space that the Thermoregulator is actively affecting.
 
 # Usage
 When used, the interface of the Thermoregulator displays two input slots.  One for cooling fuel, and one for heating fuel.  All cooling and heating fuel is consumed at the same rate.
