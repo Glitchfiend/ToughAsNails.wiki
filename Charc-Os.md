@@ -1,0 +1,1 @@
+Charc-O's are a non-nutritional food item that do not restore hunger or saturation, but provide the player with the [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth) effect upon consuming them.
