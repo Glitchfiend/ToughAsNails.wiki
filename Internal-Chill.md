@@ -1,0 +1,1 @@
+**Internal Chill** is a status effect that can be obtained when consuming items that are tagged as **cooling consumable items**, such as [Ice Cream](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cream).  When active, your body temperature will instantly be lowered by 1 level if it is neutral or above.
