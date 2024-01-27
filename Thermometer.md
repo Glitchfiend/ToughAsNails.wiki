@@ -1,0 +1,1 @@
+The **Thermometer** is a useful tool that will show the current environmental temperature.  It updates instantly, and also works in item frames.
