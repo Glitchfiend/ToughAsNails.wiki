@@ -3,7 +3,7 @@ The **Thermoregulator** is a utility block that allows you to heat, cool, or neu
 The Thermoregulator does not require redstone power to work, but it can be disabled with a redstone signal.
 
 # Usage
-When used, the interface of the Thermoregulator displays two input slots.  One for cooling fuel, and one for heating fuel.  All cooling and heating items are consumed at the same rate.
+When used, the interface of the Thermoregulator displays two input slots.  One for cooling fuel, and one for heating fuel.  All cooling and heating fuel is consumed at the same rate.
 
 ## Cooling Fuel:
 
