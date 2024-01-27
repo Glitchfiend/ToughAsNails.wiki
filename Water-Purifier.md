@@ -13,4 +13,4 @@ The bottom input slot accepts filtering items which are consumed during the filt
 * Sand
 * Charcoal
 * Prismarine Crystals
-* Heart of the Sea
+* Hearts of the Sea
