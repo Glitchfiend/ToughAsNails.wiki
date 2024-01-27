@@ -5,7 +5,9 @@ When used, the interface of the water purifier displays two input slots and one 
 
 The top input slot accepts unpurified items including canteens and bottles. Once dirty water has been filtered into regular water, it can be filtered again into purified water.
 
-The bottom input slot accepts filtering items which are consumed during the filtering process. The number of items that can be filtered depends on the filtering item used. Filtering items include:
+The bottom input slot accepts filtering items which are consumed during the filtering process. The number of items that can be filtered depends on the filtering item used.
+
+## Filtering Items:
 
 * Short Grass
 * Paper
