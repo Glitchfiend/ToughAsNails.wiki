@@ -14,7 +14,7 @@ When used, the interface of the Thermoregulator displays two input slots.  One f
 * Snow
 * Snow Blocks
 * Powder Snow Buckets
-* Ice Cream
+* [Ice Cream](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cream)
 
 ## Heating Fuel:
 
@@ -27,4 +27,4 @@ When used, the interface of the Thermoregulator displays two input slots.  One f
 * Coal Blocks
 * Charcoal
 * Lava Buckets
-* Charc-O's
+* [Charc-O's](https://github.com/Glitchfiend/ToughAsNails/wiki/Charc%E2%80%90O's)
