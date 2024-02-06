@@ -14,6 +14,7 @@ When used, the interface of the Thermoregulator displays two input slots.  One f
 * Snow
 * Snow Blocks
 * Powder Snow Buckets
+* Ice Cream
 
 ## Heating Fuel:
 
@@ -26,3 +27,4 @@ When used, the interface of the Thermoregulator displays two input slots.  One f
 * Coal Blocks
 * Charcoal
 * Lava Buckets
+* Charc-O's
