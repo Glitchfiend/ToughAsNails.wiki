@@ -7,6 +7,7 @@ Climatologists offer a variety of temperature-related items for sale:
 | Ice Cream (x2)            | Emerald (x1)              | 12                    | 1           | 0.2              |
 | Charc-O's (x2)            | Emerald (x1)              | 12                    | 1           | 0.2              |
 
+| ------------------------- | ------------------------- | --------------------- | ----------- | ---------------- |
 | Thermometer (x1)          | Emerald (x2)              | 10                    | 2           | 0.2              |
 | Temperature Gauge (x1)    | Emerald (x4)              | 5                     | 4           | 0.2              |
 
