@@ -9,3 +9,22 @@ Climatologists offer a variety of temperature-related items for sale:
 
 Climatologist houses have a chance to generate in every vanilla village type.  A screenshot of each can be seen below:
 
+### Snowy
+
+![](https://i.imgur.com/7ADsQlT.png)
+
+### Taiga
+
+![](https://i.imgur.com/1Oelxe4.png)
+
+### Plains
+
+![](https://i.imgur.com/rDulGeU.png)
+
+### Savanna
+
+![](https://i.imgur.com/jFk0cn0.png)
+
+### Desert
+
+![](https://i.imgur.com/KqmiW3o.png)
