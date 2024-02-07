@@ -29,3 +29,7 @@
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/thirst.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst-Effect)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/internal_chill.png) [Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill)  
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/internal_warmth.png) [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth)  
+
+**Villager Professions**
+
+[Climatologist](https://github.com/Glitchfiend/ToughAsNails/wiki/Climatologist)  
