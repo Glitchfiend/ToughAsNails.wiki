@@ -2,28 +2,28 @@ The **Climatologist** is a villager profession that exists to introduce players 
 
 Climatologists offer a variety of temperature-related items for trade:
 
-| Villager Level | Item for Trade (x Amount) | Item Requested (x Amount) | Trades Until Disabled | Villager XP | Price Multiplier |
-| -------------- | ------------------------- | ------------------------- | --------------------- | ----------- | ---------------- |
-| Novice         | Ice Cream (x2)            | Emerald (x1)              | 12                    | 1           | 0.2              |
-| Novice         | Charc-O's (x2)            | Emerald (x1)              | 12                    | 1           | 0.2              |
-| Apprentice     | Thermometer (x1)          | Emerald (x2)              | 10                    | 2           | 0.2              |
-| Apprentice     | Temperature Gauge (x1)    | Emerald (x4)              | 5                     | 4           | 0.2              |
-| Journeyman     | Wool Hood (x1)            | Emerald (x5)              | 12                    | 3           | 0.2              |
-| Journeyman     | Leaf Veil (x1)            | Emerald (x5)              | 12                    | 3           | 0.2              |
-| Journeyman     | Wool Boots (x1)           | Emerald (x4)              | 12                    | 3           | 0.2              |
-| Journeyman     | Leaf Greaves (x1)         | Emerald (x4)              | 12                    | 3           | 0.2              |
-| Expert         | Wool Parka (x1)           | Emerald (x7)              | 12                    | 3           | 0.2              |
-| Expert         | Leaf Poncho (x1)          | Emerald (x7)              | 12                    | 3           | 0.2              |
-| Expert         | Wool Pants (x1)           | Emerald (x3)              | 12                    | 3           | 0.2              |
-| Expert         | Leaf Pants (x1)           | Emerald (x3)              | 12                    | 3           | 0.2              |
-| Master         | Powder Snow Bucket (x1)   | Emerald (x4)              | 10                    | 2           | 0.2              |
-| Master         | Lava Bucket (x1)          | Emerald (x4)              | 10                    | 2           | 0.2              |
-| Master         | Packed Ice (x8)           | Emerald (x4)              | 20                    | 1           | 0.2              |
-| Master         | Magma Block (x8)          | Emerald (x4)              | 20                    | 1           | 0.2              |
-| Master         | Emerald (x1)              | Packed Ice (x16)          | 10                    | 2           | 0.05             |
-| Master         | Emerald (x1)              | Magma Block (x16)         | 10                    | 2           | 0.05             |
-| Master         | Emerald (x1)              | Snowball (x16)            | 5                     | 1           | 0.05             |
-| Master         | Emerald (x1)              | Snowball (x16)            | 5                     | 1           | 0.05             |
+| Villager Level | Item for Trade (x Amount) | Item Requested (x Amount) | Trades Until Disabled | XP to Villager | Price Multiplier |
+| -------------- | ------------------------- | ------------------------- | --------------------- | -------------- | ---------------- |
+| Novice         | Ice Cream (x2)            | Emerald (x1)              | 12                    | 1              | 0.2              |
+| Novice         | Charc-O's (x2)            | Emerald (x1)              | 12                    | 1              | 0.2              |
+| Apprentice     | Thermometer (x1)          | Emerald (x2)              | 10                    | 2              | 0.2              |
+| Apprentice     | Temperature Gauge (x1)    | Emerald (x4)              | 5                     | 4              | 0.2              |
+| Journeyman     | Wool Hood (x1)            | Emerald (x5)              | 12                    | 3              | 0.2              |
+| Journeyman     | Leaf Veil (x1)            | Emerald (x5)              | 12                    | 3              | 0.2              |
+| Journeyman     | Wool Boots (x1)           | Emerald (x4)              | 12                    | 3              | 0.2              |
+| Journeyman     | Leaf Greaves (x1)         | Emerald (x4)              | 12                    | 3              | 0.2              |
+| Expert         | Wool Parka (x1)           | Emerald (x7)              | 12                    | 3              | 0.2              |
+| Expert         | Leaf Poncho (x1)          | Emerald (x7)              | 12                    | 3              | 0.2              |
+| Expert         | Wool Pants (x1)           | Emerald (x3)              | 12                    | 3              | 0.2              |
+| Expert         | Leaf Pants (x1)           | Emerald (x3)              | 12                    | 3              | 0.2              |
+| Master         | Powder Snow Bucket (x1)   | Emerald (x4)              | 10                    | 2              | 0.2              |
+| Master         | Lava Bucket (x1)          | Emerald (x4)              | 10                    | 2              | 0.2              |
+| Master         | Packed Ice (x8)           | Emerald (x4)              | 20                    | 1              | 0.2              |
+| Master         | Magma Block (x8)          | Emerald (x4)              | 20                    | 1              | 0.2              |
+| Master         | Emerald (x1)              | Packed Ice (x16)          | 10                    | 2              | 0.05             |
+| Master         | Emerald (x1)              | Magma Block (x16)         | 10                    | 2              | 0.05             |
+| Master         | Emerald (x1)              | Snowball (x16)            | 5                     | 1              | 0.05             |
+| Master         | Emerald (x1)              | Snowball (x16)            | 5                     | 1              | 0.05             |
 
 Climatologist houses have a chance to generate in every vanilla village type.  A screenshot of each can be seen below:
 
