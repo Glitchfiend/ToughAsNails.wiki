@@ -2,10 +2,10 @@ The **Climatologist** is a villager profession that exists to introduce players 
 
 Climatologists offer a variety of temperature-related items for sale:
 
-| Item Requested (x Amount) | Item Given (x Amount) | Trades Until Disabled | Villager XP |
-| ------------------------- | --------------------- | --------------------- | ----------- |
-| Content Cell              | Content Cell          |                       |             |
-| Content Cell              | Content Cell          |                       |             |
+| Villager Level | Item Requested (x Amount) | Item Given (x Amount) | Trades Until Disabled | Villager XP |
+| -------------- | ------------------------- | --------------------- | --------------------- | ----------- |
+| 1              | Content Cell              | Content Cell          |                       |             |
+| 1              | Content Cell              | Content Cell          |                       |             |
 
 Climatologist houses have a chance to generate in every vanilla village type.  A screenshot of each can be seen below:
 
