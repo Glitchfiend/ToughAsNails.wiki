@@ -1,6 +1,6 @@
 The **Climatologist** is a villager profession that exists to introduce players to the [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature) mechanic.  Climatologists use the [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator) as their job site, with one generating inside every Climatologist house.
 
-Climatologists offer a variety of temperature-related items for sale:
+Climatologists offer a variety of temperature-related items for trade:
 
 | Villager Level | Item for Trade (x Amount) | Item Requested (x Amount) | Trades Until Disabled | Villager XP | Price Multiplier |
 | -------------- | ------------------------- | ------------------------- | --------------------- | ----------- | ---------------- |
