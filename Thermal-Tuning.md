@@ -1,1 +1,1 @@
-Will edit later
+**Thermal Tuning** is a **treasure enchantment** available for Chestplates.  It completely neutralizes body temperature.
