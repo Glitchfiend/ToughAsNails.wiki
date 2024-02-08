@@ -22,6 +22,11 @@
 ![](https://i.imgur.com/NS1NYSe.png) [Leaf Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor)  
 ![](https://i.imgur.com/ETGBzYY.png) [Wool Armor](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor)  
 
+**Enchantments**
+
+[Thermal Tuning](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermal-Tuning)  
+[Water Cleansing](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Cleansing)  
+
 **Status Effects**
 
 ![](https://raw.githubusercontent.com/Glitchfiend/ToughAsNails/HEAD/common/src/main/resources/assets/toughasnails/textures/mob_effect/climate_clemency.png) [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency)  
