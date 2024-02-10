@@ -4,8 +4,8 @@
 
 **Features**
 
-![](https://i.imgur.com/QtrXbFy.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)  
-![](https://i.imgur.com/LcGqv5M.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)  
+![](https://i.imgur.com/Fim7OKk.png) [Body Temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature)  
+![](https://i.imgur.com/jz01RiC.png) [Thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst)  
 
 **Blocks**
 
