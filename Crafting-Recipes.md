@@ -34,6 +34,38 @@
 
 ![](https://i.imgur.com/S6HUUlr.png)
 
+### Ice Cream
+
+![](https://i.imgur.com/Pou3ThL.png)
+
+### Charc-O's
+
+![](https://i.imgur.com/Qb8Kdt3.png)
+
+### Leather Canteen
+
+![](https://i.imgur.com/Saj19lv.png)
+
+### Copper Canteen
+
+![](https://i.imgur.com/rgK6a0R.png)
+
+### Iron Canteen
+
+![](https://i.imgur.com/Dqm62j5.png)
+
+### Gold Canteen
+
+![](https://i.imgur.com/vkYQjTI.png)
+
+### Diamond Canteen
+
+![](https://i.imgur.com/ysJoHsq.png)
+
+### Netherite Canteen
+
+![](https://i.imgur.com/KoK4608.png)
+
 ### Apple Juice
 
 ![](https://i.imgur.com/JYDS26a.png)
