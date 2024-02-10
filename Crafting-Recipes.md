@@ -10,6 +10,8 @@
 
 **[Water Purifying](#water-purifying)**
 
+**[Potions](#potions)**
+
 ---
 
 # Blocks
@@ -154,3 +156,10 @@
 ### Purified Water Canteen
 
 ![](https://i.imgur.com/jneFjff.png)
+
+# Potions
+[Return to top](#top)
+
+### Potion of Ice Resistance
+
+![](https://i.imgur.com/8en9BR8.png)
