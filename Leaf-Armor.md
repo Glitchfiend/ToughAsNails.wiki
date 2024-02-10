@@ -1,1 +1,1 @@
-Leaf armor can be crafted using leaves of any kind, and offers protection from Hyperthermia.
+Leaf armor can be crafted using leaves of any kind, and offers protection from Hyperthermia.  Leaf armor's color will automatically change to match the foliage color of the biome you're in.
