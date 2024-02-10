@@ -4,7 +4,7 @@
 
 **[Items](#items)**
 
-**[Juices](#juices)**
+**[Water Purifying](#water purifying)**
 
 ---
 
@@ -34,9 +34,6 @@
 
 ![](https://i.imgur.com/S6HUUlr.png)
 
-# Juices
-[Return to top](#top)
-
 ### Apple Juice
 
 ![](https://i.imgur.com/JYDS26a.png)
@@ -64,3 +61,6 @@
 ### Sweet Berry Juice
 
 ![](https://i.imgur.com/LuqVMhm.png)
+
+# Water Purifying
+[Return to top](#top)
