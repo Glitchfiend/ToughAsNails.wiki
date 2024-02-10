@@ -9,7 +9,6 @@
 Your body temperature will slowly change to match the environmental temperature, which can be affected by many different sources, including the following:
 
 - Biome Temperature
-- *Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)*
 - Time of Day
 - Weather
 - Altitude
@@ -19,6 +18,7 @@ Your body temperature will slowly change to match the environmental temperature,
 - Armor ([Leaf](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor) / [Wool](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor) Armor)
 - Held Items (Main or Off-Hand)
 - Consumed Items ([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth))
+- *Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)*
 
 A [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer) can be used to immediately check the current environmental temperature. 
  When your body temperature is in the Icy/Hot range, you will be at risk of Hypo/Hyperthermia respectively, which will slowly damage you over time.
