@@ -4,6 +4,8 @@
 
 **[Items](#items)**
 
+**[Juices](#juices)**
+
 ---
 
 # Blocks
@@ -31,3 +33,34 @@
 ### Thermometer
 
 ![](https://i.imgur.com/S6HUUlr.png)
+
+# Juices
+[Return to top](#top)
+
+### Apple Juice
+
+![](https://i.imgur.com/JYDS26a.png)
+
+### Cactus Juice
+
+![](https://i.imgur.com/DGyPNQ9.png)
+
+### Chorus Fruit Juice
+
+![](https://i.imgur.com/jY46ToP.png)
+
+### Glow Berry Juice
+
+![](https://i.imgur.com/IjW9naL.png)
+
+### Melon Juice
+
+![](https://i.imgur.com/ouclZUV.png)
+
+### Pumpkin Juice
+
+![](https://i.imgur.com/Gq4j5E0.png)
+
+### Sweet Berry Juice
+
+![](https://i.imgur.com/LuqVMhm.png)
