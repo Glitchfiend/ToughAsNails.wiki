@@ -12,7 +12,7 @@ The bottom input slot accepts filtering items which are consumed during the filt
 * Short Grass
 * Paper
 * Gravel
-* Sand
+* Sand (Block Tag)
 * Charcoal
 * Prismarine Crystals
 * Hearts of the Sea
