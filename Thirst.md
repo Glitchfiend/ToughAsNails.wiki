@@ -12,6 +12,6 @@ In addition, potions and buckets of milk also restore thirst.  To see the amount
 
 (_**NOTE:** You can change whether Thirst will prevent you from sprinting and/or regenerating health in the configuration settings!_)
 
-(_**NOTE:** You can also completely disable the Thirst mechanic in the configuration settings!_)
+(_**NOTE:** You can also completely disable the Thirst feature in the configuration settings!_)
 
 ![](https://i.imgur.com/Cnk7zEi.png)
