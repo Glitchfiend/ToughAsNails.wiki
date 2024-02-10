@@ -23,7 +23,7 @@ Your body temperature will slowly change to match the environmental temperature,
 A [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer) can be used to immediately check the current environmental temperature. 
  When your body temperature is in the Icy/Hot range, you will be at risk of Hypo/Hyperthermia respectively, which will slowly damage you over time.
 
-Temperature sources such as blocks, armor, held items, and consumed items will show a tooltip for whether they provide cooling or heating.  Additionally, Potions of Fire Resistance and [Ice Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Resistance), as well as the temporary [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency) effect and the [Thermal Tuning](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermal-Tuning) enchantment can protect you from the negative effects of extreme temperatures.
+Temperature sources such as blocks, armor, held items, and consumed items will show a tooltip for whether they provide cooling or heating.  Additionally, Potions of Fire Resistance and [Ice Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Resistance), the temporary [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency) effect, and the [Thermal Tuning](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermal-Tuning) enchantment can protect you from the negative effects of extreme temperatures.
 
 ![](https://i.imgur.com/MBZsPG2.png)
 
