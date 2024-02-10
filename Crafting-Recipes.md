@@ -4,7 +4,7 @@
 
 **[Items](#items)**
 
-**[Water Purifying](#water purifying)**
+**[Water Purifying](#water-purifying)**
 
 ---
 
