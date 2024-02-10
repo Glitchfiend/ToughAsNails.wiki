@@ -8,6 +8,6 @@
 - Blocks
 - Armor
 - Held Items (Main or Off-Hand)
-- Consumed Items ([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth)
+- Consumed Items ([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth))
 - Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)
 
