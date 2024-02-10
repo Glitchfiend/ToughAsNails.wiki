@@ -1,1 +1,1 @@
-**Thermal Tuning** is a **treasure enchantment** available for Chestplates.  It completely neutralizes body temperature.  It is obtained in the same way that other treasure enchantments are (Enchanted books from chest loot, etc.)
+**Thermal Tuning** is a **treasure enchantment** available for Chestplates.  It completely neutralizes body temperature.  It cannot be obtained from an enchanting table, and is found the same way that other treasure enchantments are (Enchanted books from chest loot, etc.)
