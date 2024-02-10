@@ -25,6 +25,8 @@ A [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer) ca
 
 Temperature sources such as blocks, armor, held items, and consumed items will show a tooltip for whether they provide cooling or heating.  Additionally, Potions of Fire Resistance and [Ice Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Resistance), the temporary [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency) effect, and the [Thermal Tuning](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermal-Tuning) enchantment can protect you from the negative effects of extreme temperatures.
 
+Additionally, you can use the temperature debugging visualizer by pressing F3 + 7 to see the range that cooling/heating blocks can be detected, as well as a visualization of the [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)'s temperature spread.
+
 ![](https://i.imgur.com/MBZsPG2.png)
 
 ![](https://i.imgur.com/LVpRK1E.png)
