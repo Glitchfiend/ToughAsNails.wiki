@@ -4,6 +4,10 @@
 
 **[Items](#items)**
 
+**[Armor](#armor)**
+
+**[Juices](#juices)**
+
 **[Water Purifying](#water-purifying)**
 
 ---
@@ -65,6 +69,44 @@
 ### Netherite Canteen
 
 ![](https://i.imgur.com/KoK4608.png)
+
+# Armor
+[Return to top](#top)
+
+### Leaf Veil
+
+![](https://i.imgur.com/RD0nmGx.png)
+
+### Leaf Poncho
+
+![](https://i.imgur.com/KSu22Md.png)
+
+### Leaf Pants
+
+![](https://i.imgur.com/NHAYCl4.png)
+
+### Leaf Greaves
+
+![](https://i.imgur.com/Cbodoqb.png)
+
+### Wool Hood
+
+![](https://i.imgur.com/kGd6pUM.png)
+
+### Wool Parka
+
+![](https://i.imgur.com/RLm2Gdx.png)
+
+### Wool Pants
+
+![](https://i.imgur.com/czJc7qi.png)
+
+### Wool Boots
+
+![](https://i.imgur.com/6ZX0Ama.png)
+
+# Juices
+[Return to top](#top)
 
 ### Apple Juice
 
