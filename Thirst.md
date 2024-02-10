@@ -10,4 +10,4 @@ You can also make various [juices](https://github.com/Glitchfiend/ToughAsNails/w
 
 In addition, potions and buckets of milk also restore thirst.  To see the amount of thirst that a drink restores, hover over it in your inventory and check the info in the tooltip.
 
-https://i.imgur.com/Cnk7zEi.png
+![](https://i.imgur.com/Cnk7zEi.png)
