@@ -27,6 +27,8 @@ Temperature sources such as blocks, armor, held items, and consumed items will s
 
 Additionally, you can use the temperature debugging visualizer by pressing F3 + 7 to see the range that cooling/heating blocks can be detected, as well as a visualization of the [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)'s temperature spread.
 
+(_**NOTE:** You can also completely disable the Body Temperature feature in the configuration settings!_)
+
 ![](https://i.imgur.com/MBZsPG2.png)
 
 ![](https://i.imgur.com/LVpRK1E.png)
