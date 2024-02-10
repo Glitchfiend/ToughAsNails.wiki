@@ -13,7 +13,7 @@ Your body temperature will slowly change to match the environmental temperature,
 - Weather
 - Altitude
 - Immersion (Wet, On Fire, In Powder Snow, etc.)
-- Blocks
+- Blocks (Default proximity of 8 blocks)
 - [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)
 - Armor ([Leaf](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor) / [Wool](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor) Armor)
 - Held Items (Main or Off-Hand)
@@ -26,6 +26,8 @@ A [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer) ca
 Temperature sources such as blocks, armor, held items, and consumed items will show a tooltip for whether they provide cooling or heating.  Additionally, Potions of Fire Resistance and [Ice Resistance](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Resistance), the temporary [Climate Clemency](https://github.com/Glitchfiend/ToughAsNails/wiki/Climate-Clemency) effect, and the [Thermal Tuning](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermal-Tuning) enchantment can protect you from the negative effects of extreme temperatures.
 
 Additionally, you can use the temperature debugging visualizer by pressing F3 + 7 to see the range that cooling/heating blocks can be detected, as well as a visualization of the [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)'s temperature spread.
+
+(_**NOTE:** You can change the max proximity of heating/cooling blocks in the configuration settings!_)
 
 (_**NOTE:** You can also completely disable the Body Temperature feature in the configuration settings!_)
 
