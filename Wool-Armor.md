@@ -1,1 +1,1 @@
-Wool armor can be crafted using wool, and offers protection from Hypothermia.
+Wool armor can be crafted using wool, and offers protection from Hypothermia.  Wool armor can be dyed any color, similar to Leather armor.
