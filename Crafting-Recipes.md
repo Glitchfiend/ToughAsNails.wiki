@@ -17,7 +17,7 @@
 # Blocks
 [Return to top](#top)
 
-### Thermoregulator
+### [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)
 
 ![](https://i.imgur.com/gEGTiLF.png)
 
