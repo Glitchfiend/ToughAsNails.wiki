@@ -64,3 +64,19 @@
 
 # Water Purifying
 [Return to top](#top)
+
+### Water Bottle
+
+![](https://i.imgur.com/T0oKGu1.png)
+
+### Water Canteen
+
+![](https://i.imgur.com/MNluHXQ.png)
+
+### Purified Water Bottle
+
+![](https://i.imgur.com/dbaBde0.png)
+
+### Purified Water Canteen
+
+![](https://i.imgur.com/jneFjff.png)
