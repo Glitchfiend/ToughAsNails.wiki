@@ -1,4 +1,12 @@
-**Body Temperature** is one of the core mechanics of Tough As Nails.  Your body temperature will slowly change to match the environmental temperature, which can be affected by many different sources, including the following:
+**Body Temperature** is one of the core mechanics of Tough As Nails.  Temperature works on a 5-tier scale, consisting of the following values:
+
+- Icy
+- Cold
+- Neutral
+- Warm
+- Hot
+
+Your body temperature will slowly change to match the environmental temperature, which can be affected by many different sources, including the following:
 
 - Biome Temperature
 - Time of Day
@@ -11,3 +19,10 @@
 - Consumed Items ([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth))
 - Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)
 
+Sources such as blocks, armor, held items, and consumed items will show a tooltip for whether they provide cooling or heating.
+
+When your body temperature is in the Icy/Hot range, you will be at risk of Hypo/Hyperthermia respectively, which will slowly damage you over time.
+
+![](https://i.imgur.com/MBZsPG2.png)
+
+![](https://i.imgur.com/LVpRK1E.png)
