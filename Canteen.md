@@ -11,4 +11,4 @@ Canteens are tiered, and canteens made of better materials can be drank from mor
 
 Additionally, canteens can also be purified with a [Water Purifier](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier), or you can enchant them with the [Water Cleansing](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Cleansing) treasure enchantment to automatically purify any water you gather.  To see the amount of thirst that a canteen restores, hover over it in your inventory and check the info in the tooltip.
 
-(_**NOTE:** You can change whether gathering water in Canteens removes the water block in the configuration settings!_)
+(_**NOTE:** You can change whether gathering water in Canteens removes water source blocks in the configuration settings!_)
