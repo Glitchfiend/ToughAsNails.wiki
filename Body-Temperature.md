@@ -9,7 +9,7 @@
 Your body temperature will slowly change to match the environmental temperature, which can be affected by many different sources, including the following:
 
 - Biome Temperature
-- Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)
+- *Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)*
 - Time of Day
 - Weather
 - Altitude
