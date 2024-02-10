@@ -14,6 +14,7 @@ Your body temperature will slowly change to match the environmental temperature,
 - Altitude
 - Immersion (Wet, On Fire, In Powder Snow, etc.)
 - Blocks
+- [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)
 - Armor
 - Held Items (Main or Off-Hand)
 - Consumed Items ([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth))
@@ -21,7 +22,8 @@ Your body temperature will slowly change to match the environmental temperature,
 
 Sources such as blocks, armor, held items, and consumed items will show a tooltip for whether they provide cooling or heating.
 
-When your body temperature is in the Icy/Hot range, you will be at risk of Hypo/Hyperthermia respectively, which will slowly damage you over time.
+A [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer) can be used to immediately check the current environmental temperature. 
+ When your body temperature is in the Icy/Hot range, you will be at risk of Hypo/Hyperthermia respectively, which will slowly damage you over time.
 
 ![](https://i.imgur.com/MBZsPG2.png)
 
