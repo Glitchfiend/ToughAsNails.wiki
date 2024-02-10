@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/r0ZlRwr.png)
 
-**Tough As Nails** is a survival mod that aims to increase difficulty through realistic features such as **thirst and body temperature**. 
+**Tough As Nails** is a survival mod that adds various features to increase the game's difficulty, including **body temperature and thirst**.
 
 Here you can find crafting recipes, information about core features of the mod, and more!
 
