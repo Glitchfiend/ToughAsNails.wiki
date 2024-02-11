@@ -7,24 +7,24 @@ When used, the interface of the Thermoregulator displays two input slots.  One f
 
 ## Cooling Fuel:
 
-* Ice
-* Packed Ice
-* Blue Ice
-* Snowballs
-* Snow
-* Snow Blocks
-* Powder Snow Buckets
-* [Ice Cream](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cream)
+* **Ice**
+* **Packed Ice**
+* **Blue Ice**
+* **Snowballs**
+* **Snow**
+* **Snow Blocks**
+* **Powder Snow Buckets**
+* **[Ice Cream](https://github.com/Glitchfiend/ToughAsNails/wiki/Ice-Cream)**
 
 ## Heating Fuel:
 
-* Magma Blocks
-* Magma Cream
-* Blaze Powder
-* Blaze Rods
-* Fire Charges
-* Coal
-* Coal Blocks
-* Charcoal
-* Lava Buckets
-* [Charc-O's](https://github.com/Glitchfiend/ToughAsNails/wiki/Charc%E2%80%90O's)
+* **Magma Blocks**
+* **Magma Cream**
+* **Blaze Powder**
+* **Blaze Rods**
+* **Fire Charges**
+* **Coal**
+* **Coal Blocks**
+* **Charcoal**
+* **Lava Buckets**
+* **[Charc-O's](https://github.com/Glitchfiend/ToughAsNails/wiki/Charc%E2%80%90O's)**
