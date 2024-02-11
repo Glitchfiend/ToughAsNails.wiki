@@ -145,13 +145,13 @@
 
 ![](https://i.imgur.com/T0oKGu1.png)
 
-### Water [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)
-
-![](https://i.imgur.com/MNluHXQ.png)
-
 ### Purified Water Bottle
 
 ![](https://i.imgur.com/dbaBde0.png)
+
+### Water [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)
+
+![](https://i.imgur.com/MNluHXQ.png)
 
 ### Purified Water [Canteen](https://github.com/Glitchfiend/ToughAsNails/wiki/Canteen)
 
