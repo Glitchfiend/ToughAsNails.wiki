@@ -9,10 +9,10 @@ The bottom input slot accepts filtering items which are consumed during the filt
 
 ## Filtering Items (Worst to Best):
 
-* Short Grass
-* Paper
-* Gravel
-* Sand (Block Tag)
-* Charcoal
-* Prismarine Crystals
-* Hearts of the Sea
+* Short Grass - 5 seconds
+* Paper - 10 seconds
+* Gravel - 20 seconds
+* Sand (Block Tag) - 40 seconds
+* Charcoal - 80 seconds
+* Prismarine Crystals - 160 seconds
+* Hearts of the Sea - 320 seconds
