@@ -138,7 +138,7 @@
 
 ![](https://i.imgur.com/LuqVMhm.png)
 
-# Water Purifying
+# [Water Purifying](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier)
 [Return to top](#top)
 
 ### Water Bottle
