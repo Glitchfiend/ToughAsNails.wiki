@@ -7,12 +7,12 @@ The top input slot accepts unpurified items including canteens and bottles. Once
 
 The bottom input slot accepts filtering items which are consumed during the filtering process. The number of items that can be filtered depends on the filtering item used.
 
-## Filtering Items (Worst to Best):
+## Filtering Items:
 
-* **Short Grass** - 5 seconds
-* **Paper** - 10 seconds
-* **Gravel** - 20 seconds
-* **Sand** _(Block Tag)_ - 40 seconds
-* **Charcoal** - 80 seconds
-* **Prismarine Crystals** - 160 seconds
-* **Hearts of the Sea** - 320 seconds
+* **Short Grass** - 5 seconds filtering time
+* **Paper** - 10 seconds filtering time
+* **Gravel** - 20 seconds filtering time
+* **Sand** _(Block Tag)_ - 40 seconds filtering time
+* **Charcoal** - 80 seconds filtering time
+* **Prismarine Crystals** - 160 seconds filtering time
+* **Hearts of the Sea** - 320 seconds filtering time
