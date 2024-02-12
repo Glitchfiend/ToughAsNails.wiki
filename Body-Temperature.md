@@ -1,4 +1,4 @@
-**Body Temperature** is one of the core mechanics of Tough As Nails.  Temperature works on a 5-tier scale, consisting of the following values:
+**Body Temperature** is one of the core mechanics of Tough As Nails.  Temperature works on a 5-tier scale, consisting of the following levels:
 
 - ![](https://i.imgur.com/Ji6QzAv.png) **Icy**  
 - ![](https://i.imgur.com/K6KPGgv.png) **Cold**  
