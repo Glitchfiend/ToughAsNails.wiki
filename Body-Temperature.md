@@ -9,16 +9,16 @@
 Your body temperature will slowly change to match the environmental temperature, which can be affected by many different sources, including the following:
 
 - Biome Temperature
-- Time of Day
-- Weather
-- Altitude
-- Immersion (Wet, On Fire, In Powder Snow, etc.)
-- Blocks (Default proximity of 8 blocks)
+- Time of Day _(Colder at night in non-neutral biomes)_
+- Precipitation
+- Altitude _(In Overworld-like dimensions)_
+- Immersion _(Wet, On Fire, In Powder Snow, etc.)_
+- Blocks _(Default proximity of 8 blocks)_
 - [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)
-- Armor ([Leaf](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor) / [Wool](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor) Armor)
-- Held Items (Main or Off-Hand)
-- Consumed Items ([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth))
-- *Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)*
+- Armor _([Leaf](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor) / [Wool](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor) Armor)_
+- Held Items _(Main or Off-Hand)_
+- Consumed Items _([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth))_
+- _Season (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)_
 
 A [Thermometer](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermometer) can be used to immediately check the current environmental temperature. 
  When your body temperature is in the Icy/Hot range, you will be at risk of Hypo/Hyperthermia respectively, which will slowly damage you over time.
