@@ -1,10 +1,10 @@
 **Body Temperature** is one of the core mechanics of Tough As Nails.  Temperature works on a 5-tier scale, consisting of the following values:
 
-![](https://i.imgur.com/Ji6QzAv.png) **Icy**  
-![](https://i.imgur.com/K6KPGgv.png) **Cold**  
-![](https://i.imgur.com/GaRnj3b.png) **Neutral**  
-![](https://i.imgur.com/xgu1j9m.png) **Warm**  
-![](https://i.imgur.com/lryslb8.png) **Hot**  
+- ![](https://i.imgur.com/Ji6QzAv.png) **Icy**  
+- ![](https://i.imgur.com/K6KPGgv.png) **Cold**  
+- ![](https://i.imgur.com/GaRnj3b.png) **Neutral**  
+- ![](https://i.imgur.com/xgu1j9m.png) **Warm**  
+- ![](https://i.imgur.com/lryslb8.png) **Hot**  
 
 Your body temperature will slowly change to match the environmental temperature, which can be affected by many different sources, including the following:
 
