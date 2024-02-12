@@ -11,9 +11,9 @@ Your body temperature will slowly change to match the environmental temperature,
 - **Biome Temperature**
 - **Time of Day** _(Colder at night in non-neutral biomes)_
 - **Precipitation**
-- **Altitude** _(In Overworld-like dimensions)_
+- **Altitude** _(Cold above 160, warm below -32 in Overworld-like dimensions)_
 - **Immersion** _(Wet, On Fire, In Powder Snow, etc.)_
-- **Blocks** _(Default proximity of 8 blocks)_
+- **Blocks** _(Proximity of 8 blocks)_
 - **[Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)**
 - **Armor** _([Leaf](https://github.com/Glitchfiend/ToughAsNails/wiki/Leaf-Armor) / [Wool](https://github.com/Glitchfiend/ToughAsNails/wiki/Wool-Armor) Armor)_
 - **Held Items** _(Main or Off-Hand)_
@@ -28,6 +28,8 @@ Temperature sources such as blocks, armor, held items, and consumed items will s
 Additionally, you can use the temperature debugging visualizer by pressing F3 + 7 to see the range that cooling/heating blocks can be detected, as well as a visualization of the [Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)'s temperature spread.
 
 (_**NOTE:** You can change the max proximity of heating/cooling blocks in the configuration settings!_)
+
+(_**NOTE:** You can change the Y levels for the altitude temperature modifier in the configuration settings!_)
 
 (_**NOTE:** You can also completely disable the Body Temperature feature in the configuration settings!_)
 
