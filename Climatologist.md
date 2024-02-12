@@ -6,8 +6,10 @@ Climatologists offer a variety of temperature-related items for trade:
 | -------------- | ------------------------- | ------------------------- | --------------------- | -------------- | ---------------- |
 | Novice         | Ice Cream (x2)            | Emerald (x1)              | 12                    | 1              | 0.2              |
 | Novice         | Charc-O's (x2)            | Emerald (x1)              | 12                    | 1              | 0.2              |
-| Apprentice     | Thermometer (x1)          | Emerald (x2)              | 10                    | 2              | 0.2              |
-| Apprentice     | Temperature Gauge (x1)    | Emerald (x4)              | 5                     | 4              | 0.2              |
+| Apprentice     | Packed Ice (x8)           | Emerald (x4)              | 16                    | 1              | 0.2              |
+| Apprentice     | Magma Block (x8)          | Emerald (x4)              | 16                    | 1              | 0.2              |
+| Apprentice     | Emerald (x1)              | Packed Ice (x16)          | 10                    | 2              | 0.05             |
+| Apprentice     | Emerald (x1)              | Magma Block (x16)         | 10                    | 2              | 0.05             |
 | Journeyman     | Wool Hood (x1)            | Emerald (x5)              | 12                    | 3              | 0.2              |
 | Journeyman     | Leaf Veil (x1)            | Emerald (x5)              | 12                    | 3              | 0.2              |
 | Journeyman     | Wool Boots (x1)           | Emerald (x4)              | 12                    | 3              | 0.2              |
@@ -18,10 +20,6 @@ Climatologists offer a variety of temperature-related items for trade:
 | Expert         | Leaf Pants (x1)           | Emerald (x3)              | 12                    | 3              | 0.2              |
 | Master         | Powder Snow Bucket (x1)   | Emerald (x4)              | 10                    | 2              | 0.2              |
 | Master         | Lava Bucket (x1)          | Emerald (x4)              | 10                    | 2              | 0.2              |
-| Master         | Packed Ice (x8)           | Emerald (x4)              | 20                    | 1              | 0.2              |
-| Master         | Magma Block (x8)          | Emerald (x4)              | 20                    | 1              | 0.2              |
-| Master         | Emerald (x1)              | Packed Ice (x16)          | 10                    | 2              | 0.05             |
-| Master         | Emerald (x1)              | Magma Block (x16)         | 10                    | 2              | 0.05             |
 | Master         | Emerald (x1)              | Snowball (x16)            | 5                     | 1              | 0.05             |
 | Master         | Emerald (x1)              | Snowball (x16)            | 5                     | 1              | 0.05             |
 
