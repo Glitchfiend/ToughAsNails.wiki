@@ -4,7 +4,7 @@
 
 **Tough As Nails** is a survival mod that adds various features to increase the game's difficulty, including [body temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature) and [thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst).
 
-Here you can find crafting recipes, information about core features of the mod, and more!
+Here you can find crafting recipes, information about the various features of the mod, and more!
 
 ## Check the sidebar to get started! -->
 
