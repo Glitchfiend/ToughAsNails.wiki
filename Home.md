@@ -1,6 +1,6 @@
 # Welcome to the Tough As Nails wiki!
 
-![](https://github.com/Glitchfiend/.github/blob/main/profile/toughasnailslogo.png)
+![](https://i.imgur.com/r0ZlRwr.png)
 
 **Tough As Nails** is a survival mod that adds various features to increase the game's difficulty, including [body temperature](https://github.com/Glitchfiend/ToughAsNails/wiki/Body-Temperature) and [thirst](https://github.com/Glitchfiend/ToughAsNails/wiki/Thirst).
 
