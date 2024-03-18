@@ -20,8 +20,8 @@ When used, the interface of the Thermoregulator displays two input slots.  One f
 
 * **Magma Blocks**
 * **Magma Cream**
-* **Blaze Powder**
 * **Blaze Rods**
+* **Blaze Powder**
 * **Fire Charges**
 * **Coal**
 * **Coal Blocks**
