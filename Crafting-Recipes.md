@@ -112,31 +112,31 @@
 
 ### Apple [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)
 
-![](https://i.imgur.com/yfzvcpj.png)
+![](https://i.imgur.com/123dtZA.png)
 
 ### Cactus [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)
 
-![](https://i.imgur.com/urQ2ELa.png)
+![](https://i.imgur.com/XGmgWDU.png)
 
 ### Chorus Fruit [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)
 
-![](https://i.imgur.com/4s4Jxv8.png)
+![](https://i.imgur.com/X8ihpAl.png)
 
 ### Glow Berry [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)
 
-![](https://i.imgur.com/Abreivo.png)
+![](https://i.imgur.com/HQRe7AI.png)
 
 ### Melon [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)
 
-![](https://i.imgur.com/USRgDar.png)
+![](https://i.imgur.com/AMenpx8.png)
 
 ### Pumpkin [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)
 
-![](https://i.imgur.com/D8W0jlu.png)
+![](https://i.imgur.com/VPDHUyd.png)
 
 ### Sweet Berry [Juice](https://github.com/Glitchfiend/ToughAsNails/wiki/Juice)
 
-![](https://i.imgur.com/fsi1lLq.png)
+![](https://i.imgur.com/LqDg34k.png)
 
 # [Water Purifying](https://github.com/Glitchfiend/ToughAsNails/wiki/Water-Purifier)
 [Return to top](#top)
