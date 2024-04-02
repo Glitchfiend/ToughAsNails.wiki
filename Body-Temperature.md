@@ -15,7 +15,7 @@ Your body temperature will slowly change to match the environmental temperature,
 - **Immersion** _(Wet, On Fire, In Powder Snow, etc.)_
 - **Blocks** _(Proximity of 8 blocks)_
 - **[Thermoregulator](https://github.com/Glitchfiend/ToughAsNails/wiki/Thermoregulator)**
-- **Armor** _(When wearing at least 2 pieces)_
+- **Armor** _(When wearing at least 2 pieces of Heating/Cooling Armor)_
 - **Held Items** _(Main or Off-Hand)_
 - **Consumed Items** _([Internal Chill](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Chill) / [Internal Warmth](https://github.com/Glitchfiend/ToughAsNails/wiki/Internal-Warmth))_
 - _**Season** (If [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) is installed)_
