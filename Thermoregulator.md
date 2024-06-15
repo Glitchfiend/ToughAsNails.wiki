@@ -10,6 +10,8 @@ When used, the interface of the Thermoregulator displays two input slots.  One f
 * **Ice**
 * **Packed Ice**
 * **Blue Ice**
+* **Breeze Rods**
+* **Wind Charges**
 * **Snowballs**
 * **Snow**
 * **Snow Blocks**
