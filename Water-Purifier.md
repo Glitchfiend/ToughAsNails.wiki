@@ -7,6 +7,8 @@ The top input slot accepts unpurified items including canteens and bottles. Once
 
 The bottom input slot accepts filtering items which are consumed during the filtering process. The number of items that can be filtered depends on the filtering item used.
 
+### NOTE: Canteens must be full to be filtered!
+
 ## Filtering Items:
 
 | Item                | Filtering Time |
